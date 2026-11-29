@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 1913,
+  "totalContributions": 1897,
   "months": [
     {
       "name": "Dec"
@@ -306,38 +306,6 @@ export const fallbackGithubContributions = {
     }
   ],
   "weeks": [
-    {
-      "contributionDays": [
-        {
-          "date": "2025-11-23",
-          "contributionCount": 4
-        },
-        {
-          "date": "2025-11-24",
-          "contributionCount": 4
-        },
-        {
-          "date": "2025-11-25",
-          "contributionCount": 2
-        },
-        {
-          "date": "2025-11-26",
-          "contributionCount": 3
-        },
-        {
-          "date": "2025-11-27",
-          "contributionCount": 4
-        },
-        {
-          "date": "2025-11-28",
-          "contributionCount": 3
-        },
-        {
-          "date": "2025-11-29",
-          "contributionCount": 2
-        }
-      ]
-    },
     {
       "contributionDays": [
         {
@@ -1966,7 +1934,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-21",
-          "contributionCount": 15
+          "contributionCount": 14
         }
       ]
     },
@@ -1990,14 +1958,22 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-26",
-          "contributionCount": 3
+          "contributionCount": 5
         },
         {
           "date": "2026-11-27",
-          "contributionCount": 13
+          "contributionCount": 14
         },
         {
           "date": "2026-11-28",
+          "contributionCount": 4
+        }
+      ]
+    },
+    {
+      "contributionDays": [
+        {
+          "date": "2026-11-29",
           "contributionCount": 0
         }
       ]
@@ -2007,6 +1983,30 @@ export const fallbackGithubContributions = {
 
 export const fallbackGithubPRs = {
   "merged": [
+    {
+      "id": "PR_kwDOF_U7vs8AAAABSZgxdg",
+      "title": "fix(rules): read repeated --anonymous-auth and --profiling flags the way pflag does",
+      "url": "https://github.com/kubescape/regolibrary/pull/988",
+      "repository": {
+        "nameWithOwner": "kubescape/regolibrary"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-11-27T16:09:38Z",
+      "mergedAt": "2026-11-28T13:43:50Z",
+      "closedAt": "2026-11-28T13:43:51Z"
+    },
+    {
+      "id": "PR_kwDOSbZLOs8AAAABSHJM3Q",
+      "title": "proposal(kagent): align rule descriptions, fixtures and E2E with v1.0.x matrix",
+      "url": "https://github.com/kubescape/designs-and-proposals/pull/43",
+      "repository": {
+        "nameWithOwner": "kubescape/designs-and-proposals"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-11-26T12:56:15Z",
+      "mergedAt": "2026-11-28T13:49:17Z",
+      "closedAt": "2026-11-28T13:49:17Z"
+    },
     {
       "id": "PR_kwDOF4-Lyc8AAAABRiyM6A",
       "title": "fix(printer): resolve Kustomize and Helm evidence lines for container fields",
@@ -3030,14 +3030,26 @@ export const fallbackGithubPRs = {
   ],
   "open": [
     {
-      "id": "PR_kwDOF_U7vs8AAAABSZgxdg",
-      "title": "fix(rules): read repeated --anonymous-auth and --profiling flags the way pflag does",
-      "url": "https://github.com/kubescape/regolibrary/pull/988",
+      "id": "PR_kwDOSbZLOs8AAAABSla-mw",
+      "title": "proposal(kagent): address #44 follow-up points",
+      "url": "https://github.com/kubescape/designs-and-proposals/pull/47",
       "repository": {
-        "nameWithOwner": "kubescape/regolibrary"
+        "nameWithOwner": "kubescape/designs-and-proposals"
       },
       "state": "OPEN",
-      "createdAt": "2026-11-27T16:09:38Z",
+      "createdAt": "2026-11-28T16:15:52Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
+      "id": "PR_kwDOSbZLOs8AAAABSlWTGA",
+      "title": "proposal(kagent): fix C-0325 remediation, case-insensitive C-0326, stock install notes",
+      "url": "https://github.com/kubescape/designs-and-proposals/pull/46",
+      "repository": {
+        "nameWithOwner": "kubescape/designs-and-proposals"
+      },
+      "state": "OPEN",
+      "createdAt": "2026-11-28T16:07:40Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -3086,18 +3098,6 @@ export const fallbackGithubPRs = {
       },
       "state": "OPEN",
       "createdAt": "2026-11-27T00:07:50Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
-      "id": "PR_kwDOSbZLOs8AAAABSHJM3Q",
-      "title": "proposal(kagent): align rule descriptions, fixtures and E2E with v1.0.x matrix",
-      "url": "https://github.com/kubescape/designs-and-proposals/pull/43",
-      "repository": {
-        "nameWithOwner": "kubescape/designs-and-proposals"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-11-26T12:56:15Z",
       "mergedAt": null,
       "closedAt": null
     },
