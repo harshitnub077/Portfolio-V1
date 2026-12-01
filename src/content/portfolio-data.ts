@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 1900,
+  "totalContributions": 1905,
   "months": [
     {
       "name": "Dec"
@@ -1934,7 +1934,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-21",
-          "contributionCount": 14
+          "contributionCount": 11
         }
       ]
     },
@@ -1966,7 +1966,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-28",
-          "contributionCount": 4
+          "contributionCount": 3
         }
       ]
     },
@@ -1978,7 +1978,11 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-30",
-          "contributionCount": 0
+          "contributionCount": 6
+        },
+        {
+          "date": "2026-12-01",
+          "contributionCount": 3
         }
       ]
     }
@@ -1987,6 +1991,18 @@ export const fallbackGithubContributions = {
 
 export const fallbackGithubPRs = {
   "merged": [
+    {
+      "id": "PR_kwDOF_U7vs8AAAABTFZTUg",
+      "title": "fix(testrunner): only pass a rule the fixtures its match selects; fix C-0181 match",
+      "url": "https://github.com/kubescape/regolibrary/pull/1006",
+      "repository": {
+        "nameWithOwner": "kubescape/regolibrary"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-11-30T23:29:58Z",
+      "mergedAt": "2026-12-01T12:04:59Z",
+      "closedAt": "2026-12-01T12:04:59Z"
+    },
     {
       "id": "PR_kwDOF_U7vs8AAAABSZgxdg",
       "title": "fix(rules): read repeated --anonymous-auth and --profiling flags the way pflag does",
@@ -3034,18 +3050,6 @@ export const fallbackGithubPRs = {
   ],
   "open": [
     {
-      "id": "PR_kwDOSbZLOs8AAAABSla-mw",
-      "title": "proposal(kagent): address #44 follow-up points",
-      "url": "https://github.com/kubescape/designs-and-proposals/pull/47",
-      "repository": {
-        "nameWithOwner": "kubescape/designs-and-proposals"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-11-28T16:15:52Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
       "id": "PR_kwDOSbZLOs8AAAABSlWTGA",
       "title": "proposal(kagent): fix C-0325 remediation, case-insensitive C-0326, stock install notes",
       "url": "https://github.com/kubescape/designs-and-proposals/pull/46",
@@ -3215,7 +3219,7 @@ export const fallbackGithubPRs = {
     },
     {
       "id": "PR_kwDODSVGxs8AAAABEj0LYQ",
-      "title": "frontend: HPA: Match metrics by identifier and guard status access",
+      "title": "frontend: HPA: Match metrics by identifier",
       "url": "https://github.com/kubernetes-sigs/headlamp/pull/7737",
       "repository": {
         "nameWithOwner": "kubernetes-sigs/headlamp"
@@ -3263,7 +3267,7 @@ export const fallbackGithubPRs = {
     },
     {
       "id": "PR_kwDODSVGxs8AAAABBPDxiA",
-      "title": "backend: auth: Support BaseURL in OIDC refresh and token parsing",
+      "title": "backend: auth: Keep the cookie path single-slashed for a root base URL",
       "url": "https://github.com/kubernetes-sigs/headlamp/pull/7515",
       "repository": {
         "nameWithOwner": "kubernetes-sigs/headlamp"
@@ -3359,6 +3363,18 @@ export const fallbackGithubPRs = {
     }
   ],
   "closed": [
+    {
+      "id": "PR_kwDOSbZLOs8AAAABSla-mw",
+      "title": "proposal(kagent): address #44 follow-up points",
+      "url": "https://github.com/kubescape/designs-and-proposals/pull/47",
+      "repository": {
+        "nameWithOwner": "kubescape/designs-and-proposals"
+      },
+      "state": "CLOSED",
+      "createdAt": "2026-11-28T16:15:52Z",
+      "mergedAt": null,
+      "closedAt": "2026-11-30T13:58:13Z"
+    },
     {
       "id": "PR_kwDOA5AKIc8AAAABSPIovA",
       "title": "doc: posix: list _POSIX_THREADS as 200809L",
