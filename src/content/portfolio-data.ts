@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 1905,
+  "totalContributions": 2026,
   "months": [
     {
       "name": "Dec"
@@ -1534,7 +1534,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-08-25",
-          "contributionCount": 0
+          "contributionCount": 15
         },
         {
           "date": "2026-08-26",
@@ -1626,7 +1626,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-09-14",
-          "contributionCount": 12
+          "contributionCount": 45
         },
         {
           "date": "2026-09-15",
@@ -1662,7 +1662,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-09-22",
-          "contributionCount": 26
+          "contributionCount": 41
         },
         {
           "date": "2026-09-23",
@@ -1670,7 +1670,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-09-24",
-          "contributionCount": 10
+          "contributionCount": 15
         },
         {
           "date": "2026-09-25",
@@ -1750,7 +1750,7 @@ export const fallbackGithubContributions = {
       "contributionDays": [
         {
           "date": "2026-10-11",
-          "contributionCount": 2
+          "contributionCount": 17
         },
         {
           "date": "2026-10-12",
@@ -1826,7 +1826,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-10-28",
-          "contributionCount": 14
+          "contributionCount": 23
         },
         {
           "date": "2026-10-29",
@@ -1854,7 +1854,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-03",
-          "contributionCount": 2
+          "contributionCount": 3
         },
         {
           "date": "2026-11-04",
@@ -1962,11 +1962,11 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-27",
-          "contributionCount": 14
+          "contributionCount": 17
         },
         {
           "date": "2026-11-28",
-          "contributionCount": 3
+          "contributionCount": 4
         }
       ]
     },
@@ -1978,11 +1978,19 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-30",
-          "contributionCount": 6
+          "contributionCount": 7
         },
         {
           "date": "2026-12-01",
           "contributionCount": 3
+        },
+        {
+          "date": "2026-12-02",
+          "contributionCount": 15
+        },
+        {
+          "date": "2026-12-03",
+          "contributionCount": 8
         }
       ]
     }
@@ -1991,6 +1999,42 @@ export const fallbackGithubContributions = {
 
 export const fallbackGithubPRs = {
   "merged": [
+    {
+      "id": "PR_kwDOIteNxM8AAAABTvbwiA",
+      "title": "fix(C-0312, C-0313): match Substrate WorkerPool at ate.dev/v1",
+      "url": "https://github.com/kubescape/cel-admission-library/pull/217",
+      "repository": {
+        "nameWithOwner": "kubescape/cel-admission-library"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-12-03T04:09:45Z",
+      "mergedAt": "2026-12-03T07:51:48Z",
+      "closedAt": "2026-12-03T07:51:48Z"
+    },
+    {
+      "id": "PR_kwDOF_U7vs8AAAABThU1xg",
+      "title": "fix(rules): match Substrate WorkerPool at ate.dev/v1 in C-0312, C-0313 and C-0317",
+      "url": "https://github.com/kubescape/regolibrary/pull/1015",
+      "repository": {
+        "nameWithOwner": "kubescape/regolibrary"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-12-02T10:55:19Z",
+      "mergedAt": "2026-12-03T08:42:55Z",
+      "closedAt": "2026-12-03T08:42:55Z"
+    },
+    {
+      "id": "PR_kwDOF_U7vs8AAAABTf1NCg",
+      "title": "feat(rules): add C-0327 kagent-mcp-server-unauthenticated",
+      "url": "https://github.com/kubescape/regolibrary/pull/1014",
+      "repository": {
+        "nameWithOwner": "kubescape/regolibrary"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-12-02T09:15:14Z",
+      "mergedAt": "2026-12-03T08:43:13Z",
+      "closedAt": "2026-12-03T08:43:13Z"
+    },
     {
       "id": "PR_kwDOF_U7vs8AAAABTFZTUg",
       "title": "fix(testrunner): only pass a rule the fixtures its match selects; fix C-0181 match",
@@ -2002,6 +2046,18 @@ export const fallbackGithubPRs = {
       "createdAt": "2026-11-30T23:29:58Z",
       "mergedAt": "2026-12-01T12:04:59Z",
       "closedAt": "2026-12-01T12:04:59Z"
+    },
+    {
+      "id": "PR_kwDOSbZLOs8AAAABSlWTGA",
+      "title": "proposal(kagent): fix C-0325 remediation, case-insensitive C-0326, stock install notes",
+      "url": "https://github.com/kubescape/designs-and-proposals/pull/46",
+      "repository": {
+        "nameWithOwner": "kubescape/designs-and-proposals"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-11-28T16:07:40Z",
+      "mergedAt": "2026-12-02T15:30:48Z",
+      "closedAt": "2026-12-02T15:30:49Z"
     },
     {
       "id": "PR_kwDOF_U7vs8AAAABSZgxdg",
@@ -2302,6 +2358,18 @@ export const fallbackGithubPRs = {
       "createdAt": "2026-11-04T06:28:17Z",
       "mergedAt": "2026-11-04T06:48:45Z",
       "closedAt": "2026-11-04T06:48:45Z"
+    },
+    {
+      "id": "PR_kwDOA5AKIc8AAAABMjEyqw",
+      "title": "posix: system_database: set *result to NULL on error",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/124448",
+      "repository": {
+        "nameWithOwner": "zephyrproject-rtos/zephyr"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-11-03T12:15:43Z",
+      "mergedAt": "2026-12-03T03:27:07Z",
+      "closedAt": "2026-12-03T03:27:07Z"
     },
     {
       "id": "PR_kwDOF4-Lyc8AAAABMVl9sA",
@@ -3050,14 +3118,26 @@ export const fallbackGithubPRs = {
   ],
   "open": [
     {
-      "id": "PR_kwDOSbZLOs8AAAABSlWTGA",
-      "title": "proposal(kagent): fix C-0325 remediation, case-insensitive C-0326, stock install notes",
-      "url": "https://github.com/kubescape/designs-and-proposals/pull/46",
+      "id": "PR_kwDOKToQrs8AAAABTvfEyA",
+      "title": "fix(unikontainers): stop the monitor when a poststart hook fails",
+      "url": "https://github.com/urunc-dev/urunc/pull/1257",
       "repository": {
-        "nameWithOwner": "kubescape/designs-and-proposals"
+        "nameWithOwner": "urunc-dev/urunc"
       },
       "state": "OPEN",
-      "createdAt": "2026-11-28T16:07:40Z",
+      "createdAt": "2026-12-03T04:14:58Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
+      "id": "PR_kwDOAGLDas8AAAABTVUsfw",
+      "title": "FIX: Exclude brush-erased voxels when exporting a mask to NIfTI",
+      "url": "https://github.com/invesalius/invesalius3/pull/1579",
+      "repository": {
+        "nameWithOwner": "invesalius/invesalius3"
+      },
+      "state": "OPEN",
+      "createdAt": "2026-12-01T18:56:00Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -3106,18 +3186,6 @@ export const fallbackGithubPRs = {
       },
       "state": "OPEN",
       "createdAt": "2026-11-27T00:07:50Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
-      "id": "PR_kwDOA5AKIc8AAAABMjEyqw",
-      "title": "posix: system_database: set *result to NULL on error",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/124448",
-      "repository": {
-        "nameWithOwner": "zephyrproject-rtos/zephyr"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-11-03T12:15:43Z",
       "mergedAt": null,
       "closedAt": null
     },
