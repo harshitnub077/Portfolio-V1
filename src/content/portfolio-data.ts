@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 2027,
+  "totalContributions": 2036,
   "months": [
     {
       "name": "Dec"
@@ -1534,7 +1534,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-08-25",
-          "contributionCount": 15
+          "contributionCount": 16
         },
         {
           "date": "2026-08-26",
@@ -1626,7 +1626,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-09-14",
-          "contributionCount": 45
+          "contributionCount": 46
         },
         {
           "date": "2026-09-15",
@@ -1662,7 +1662,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-09-22",
-          "contributionCount": 41
+          "contributionCount": 42
         },
         {
           "date": "2026-09-23",
@@ -1750,7 +1750,7 @@ export const fallbackGithubContributions = {
       "contributionDays": [
         {
           "date": "2026-10-11",
-          "contributionCount": 17
+          "contributionCount": 18
         },
         {
           "date": "2026-10-12",
@@ -1826,7 +1826,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-10-28",
-          "contributionCount": 23
+          "contributionCount": 24
         },
         {
           "date": "2026-10-29",
@@ -1926,7 +1926,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-19",
-          "contributionCount": 14
+          "contributionCount": 13
         },
         {
           "date": "2026-11-20",
@@ -1994,7 +1994,11 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-12-04",
-          "contributionCount": 1
+          "contributionCount": 6
+        },
+        {
+          "date": "2026-12-05",
+          "contributionCount": 0
         }
       ]
     }
@@ -3121,6 +3125,30 @@ export const fallbackGithubPRs = {
     }
   ],
   "open": [
+    {
+      "id": "PR_kwDOF_U7vs8AAAABUJnvQw",
+      "title": "docs(agent-runtime-hardening): add C-0327 to the control and mapping tables",
+      "url": "https://github.com/kubescape/regolibrary/pull/1033",
+      "repository": {
+        "nameWithOwner": "kubescape/regolibrary"
+      },
+      "state": "OPEN",
+      "createdAt": "2026-12-04T13:19:30Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
+      "id": "PR_kwDOSbZLOs8AAAABUJbqWQ",
+      "title": "proposal(kagent): correct the pod-security non-goal for Kagent v1.0.x",
+      "url": "https://github.com/kubescape/designs-and-proposals/pull/50",
+      "repository": {
+        "nameWithOwner": "kubescape/designs-and-proposals"
+      },
+      "state": "OPEN",
+      "createdAt": "2026-12-04T13:07:11Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
     {
       "id": "PR_kwDOKToQrs8AAAABTvfEyA",
       "title": "fix(unikontainers): stop the monitor when a poststart hook fails",
