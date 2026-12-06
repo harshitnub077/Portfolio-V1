@@ -266,11 +266,8 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 2036,
+  "totalContributions": 2014,
   "months": [
-    {
-      "name": "Dec"
-    },
     {
       "name": "Jan"
     },
@@ -303,41 +300,12 @@ export const fallbackGithubContributions = {
     },
     {
       "name": "Nov"
+    },
+    {
+      "name": "Dec"
     }
   ],
   "weeks": [
-    {
-      "contributionDays": [
-        {
-          "date": "2025-11-30",
-          "contributionCount": 4
-        },
-        {
-          "date": "2025-12-01",
-          "contributionCount": 9
-        },
-        {
-          "date": "2025-12-02",
-          "contributionCount": 9
-        },
-        {
-          "date": "2025-12-03",
-          "contributionCount": 2
-        },
-        {
-          "date": "2025-12-04",
-          "contributionCount": 4
-        },
-        {
-          "date": "2025-12-05",
-          "contributionCount": 3
-        },
-        {
-          "date": "2025-12-06",
-          "contributionCount": 3
-        }
-      ]
-    },
     {
       "contributionDays": [
         {
@@ -1534,7 +1502,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-08-25",
-          "contributionCount": 16
+          "contributionCount": 17
         },
         {
           "date": "2026-08-26",
@@ -1626,7 +1594,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-09-14",
-          "contributionCount": 46
+          "contributionCount": 47
         },
         {
           "date": "2026-09-15",
@@ -1662,7 +1630,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-09-22",
-          "contributionCount": 42
+          "contributionCount": 43
         },
         {
           "date": "2026-09-23",
@@ -1750,7 +1718,7 @@ export const fallbackGithubContributions = {
       "contributionDays": [
         {
           "date": "2026-10-11",
-          "contributionCount": 18
+          "contributionCount": 19
         },
         {
           "date": "2026-10-12",
@@ -1826,7 +1794,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-10-28",
-          "contributionCount": 24
+          "contributionCount": 25
         },
         {
           "date": "2026-10-29",
@@ -1962,7 +1930,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-27",
-          "contributionCount": 17
+          "contributionCount": 18
         },
         {
           "date": "2026-11-28",
@@ -1998,6 +1966,14 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-12-05",
+          "contributionCount": 6
+        }
+      ]
+    },
+    {
+      "contributionDays": [
+        {
+          "date": "2026-12-06",
           "contributionCount": 0
         }
       ]
@@ -2007,6 +1983,18 @@ export const fallbackGithubContributions = {
 
 export const fallbackGithubPRs = {
   "merged": [
+    {
+      "id": "PR_kwDOF_U7vs8AAAABUJnvQw",
+      "title": "docs(agent-runtime-hardening): add C-0327 to the control and mapping tables",
+      "url": "https://github.com/kubescape/regolibrary/pull/1033",
+      "repository": {
+        "nameWithOwner": "kubescape/regolibrary"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-12-04T13:19:30Z",
+      "mergedAt": "2026-12-05T13:47:47Z",
+      "closedAt": "2026-12-05T13:47:47Z"
+    },
     {
       "id": "PR_kwDOIteNxM8AAAABTvbwiA",
       "title": "fix(C-0312, C-0313): match Substrate WorkerPool at ate.dev/v1",
@@ -3126,14 +3114,14 @@ export const fallbackGithubPRs = {
   ],
   "open": [
     {
-      "id": "PR_kwDOF_U7vs8AAAABUJnvQw",
-      "title": "docs(agent-runtime-hardening): add C-0327 to the control and mapping tables",
-      "url": "https://github.com/kubescape/regolibrary/pull/1033",
+      "id": "PR_kwDOH8_SWs8AAAABUYNdMQ",
+      "title": "fix(rbac): let the scanner read Kagent RemoteMCPServers for C-0327 under agentRuntimePosture",
+      "url": "https://github.com/kubescape/helm-charts/pull/1073",
       "repository": {
-        "nameWithOwner": "kubescape/regolibrary"
+        "nameWithOwner": "kubescape/helm-charts"
       },
       "state": "OPEN",
-      "createdAt": "2026-12-04T13:19:30Z",
+      "createdAt": "2026-12-05T11:53:10Z",
       "mergedAt": null,
       "closedAt": null
     },
