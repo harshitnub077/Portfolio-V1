@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 2015,
+  "totalContributions": 2025,
   "months": [
     {
       "name": "Jan"
@@ -1954,7 +1954,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-12-02",
-          "contributionCount": 15
+          "contributionCount": 16
         },
         {
           "date": "2026-12-03",
@@ -1962,11 +1962,11 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-12-04",
-          "contributionCount": 6
+          "contributionCount": 7
         },
         {
           "date": "2026-12-05",
-          "contributionCount": 6
+          "contributionCount": 7
         }
       ]
     },
@@ -1974,11 +1974,15 @@ export const fallbackGithubContributions = {
       "contributionDays": [
         {
           "date": "2026-12-06",
-          "contributionCount": 2
+          "contributionCount": 1
         },
         {
           "date": "2026-12-07",
-          "contributionCount": 0
+          "contributionCount": 7
+        },
+        {
+          "date": "2026-12-08",
+          "contributionCount": 1
         }
       ]
     }
@@ -1987,6 +1991,18 @@ export const fallbackGithubContributions = {
 
 export const fallbackGithubPRs = {
   "merged": [
+    {
+      "id": "PR_kwDOH8_SWs8AAAABUYNdMQ",
+      "title": "fix(rbac): let the scanner read Kagent RemoteMCPServers for C-0327 under agentRuntimePosture",
+      "url": "https://github.com/kubescape/helm-charts/pull/1073",
+      "repository": {
+        "nameWithOwner": "kubescape/helm-charts"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-12-05T11:53:10Z",
+      "mergedAt": "2026-12-07T08:24:24Z",
+      "closedAt": "2026-12-07T08:24:24Z"
+    },
     {
       "id": "PR_kwDOF_U7vs8AAAABUJnvQw",
       "title": "docs(agent-runtime-hardening): add C-0327 to the control and mapping tables",
@@ -1998,6 +2014,18 @@ export const fallbackGithubPRs = {
       "createdAt": "2026-12-04T13:19:30Z",
       "mergedAt": "2026-12-05T13:47:47Z",
       "closedAt": "2026-12-05T13:47:47Z"
+    },
+    {
+      "id": "PR_kwDOSbZLOs8AAAABUJbqWQ",
+      "title": "proposal(kagent): correct the pod-security non-goal for Kagent v1.0.x",
+      "url": "https://github.com/kubescape/designs-and-proposals/pull/50",
+      "repository": {
+        "nameWithOwner": "kubescape/designs-and-proposals"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-12-04T13:07:11Z",
+      "mergedAt": "2026-12-07T08:21:54Z",
+      "closedAt": "2026-12-07T08:21:54Z"
     },
     {
       "id": "PR_kwDOIteNxM8AAAABTvbwiA",
@@ -3118,26 +3146,26 @@ export const fallbackGithubPRs = {
   ],
   "open": [
     {
-      "id": "PR_kwDOH8_SWs8AAAABUYNdMQ",
-      "title": "fix(rbac): let the scanner read Kagent RemoteMCPServers for C-0327 under agentRuntimePosture",
-      "url": "https://github.com/kubescape/helm-charts/pull/1073",
+      "id": "PR_kwDOH8_SWs8AAAABU7zKoQ",
+      "title": "fix(rbac): let the scanner read Kagent Harnesses and SandboxTemplates under agentRuntimePosture",
+      "url": "https://github.com/kubescape/helm-charts/pull/1084",
       "repository": {
         "nameWithOwner": "kubescape/helm-charts"
       },
       "state": "OPEN",
-      "createdAt": "2026-12-05T11:53:10Z",
+      "createdAt": "2026-12-07T20:49:41Z",
       "mergedAt": null,
       "closedAt": null
     },
     {
-      "id": "PR_kwDOSbZLOs8AAAABUJbqWQ",
-      "title": "proposal(kagent): correct the pod-security non-goal for Kagent v1.0.x",
-      "url": "https://github.com/kubescape/designs-and-proposals/pull/50",
+      "id": "PR_kwDOBVjvJ88AAAABU0gRwA",
+      "title": "Add blog post: Same Query, Four Answers",
+      "url": "https://github.com/Apicurio/apicurio.github.io/pull/142",
       "repository": {
-        "nameWithOwner": "kubescape/designs-and-proposals"
+        "nameWithOwner": "Apicurio/apicurio.github.io"
       },
       "state": "OPEN",
-      "createdAt": "2026-12-04T13:07:11Z",
+      "createdAt": "2026-12-07T13:17:29Z",
       "mergedAt": null,
       "closedAt": null
     },
