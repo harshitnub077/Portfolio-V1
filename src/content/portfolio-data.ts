@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 2025,
+  "totalContributions": 2026,
   "months": [
     {
       "name": "Jan"
@@ -1982,7 +1982,11 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-12-08",
-          "contributionCount": 1
+          "contributionCount": 2
+        },
+        {
+          "date": "2026-12-09",
+          "contributionCount": 0
         }
       ]
     }
@@ -1991,6 +1995,18 @@ export const fallbackGithubContributions = {
 
 export const fallbackGithubPRs = {
   "merged": [
+    {
+      "id": "PR_kwDOH8_SWs8AAAABU7zKoQ",
+      "title": "fix(rbac): let the scanner read Kagent Harnesses and SandboxTemplates under agentRuntimePosture",
+      "url": "https://github.com/kubescape/helm-charts/pull/1084",
+      "repository": {
+        "nameWithOwner": "kubescape/helm-charts"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-12-07T20:49:41Z",
+      "mergedAt": "2026-12-08T09:36:17Z",
+      "closedAt": "2026-12-08T09:36:17Z"
+    },
     {
       "id": "PR_kwDOH8_SWs8AAAABUYNdMQ",
       "title": "fix(rbac): let the scanner read Kagent RemoteMCPServers for C-0327 under agentRuntimePosture",
@@ -3145,18 +3161,6 @@ export const fallbackGithubPRs = {
     }
   ],
   "open": [
-    {
-      "id": "PR_kwDOH8_SWs8AAAABU7zKoQ",
-      "title": "fix(rbac): let the scanner read Kagent Harnesses and SandboxTemplates under agentRuntimePosture",
-      "url": "https://github.com/kubescape/helm-charts/pull/1084",
-      "repository": {
-        "nameWithOwner": "kubescape/helm-charts"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-12-07T20:49:41Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
     {
       "id": "PR_kwDOBVjvJ88AAAABU0gRwA",
       "title": "Add blog post: Same Query, Four Answers",
