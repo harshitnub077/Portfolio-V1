@@ -138,7 +138,7 @@ export const experience = [
     org: "Zephyr RTOS",
     role: "Linux Foundation · OSS",
     when: "Jul 2026 — Now",
-    line: "15 merged PRs — POSIX & kernel concurrency, ESP32 I2S lockups, Bluetooth hard-faults.",
+    line: "16 merged PRs — POSIX & kernel concurrency, ESP32 I2S lockups, Bluetooth hard-faults.",
   },
   {
     org: "Kubescape",

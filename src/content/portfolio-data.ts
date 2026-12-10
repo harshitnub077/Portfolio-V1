@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 2026,
+  "totalContributions": 2030,
   "months": [
     {
       "name": "Jan"
@@ -1894,7 +1894,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-19",
-          "contributionCount": 13
+          "contributionCount": 14
         },
         {
           "date": "2026-11-20",
@@ -1986,6 +1986,10 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-12-09",
+          "contributionCount": 3
+        },
+        {
+          "date": "2026-12-10",
           "contributionCount": 0
         }
       ]
@@ -2584,6 +2588,18 @@ export const fallbackGithubPRs = {
       "closedAt": "2026-10-05T07:42:43Z"
     },
     {
+      "id": "PR_kwDOC8Dqbc8AAAABGbCppw",
+      "title": "fix(storage): don't repeat the sort column in artifact search ORDER BY",
+      "url": "https://github.com/Apicurio/apicurio-registry/pull/10413",
+      "repository": {
+        "nameWithOwner": "Apicurio/apicurio-registry"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-10-03T10:49:26Z",
+      "mergedAt": "2026-12-09T08:39:22Z",
+      "closedAt": "2026-12-09T08:39:22Z"
+    },
+    {
       "id": "PR_kwDOAPIZOs8AAAABGRenSg",
       "title": "fix(api): enforce write permission on copyright mutation endpoints",
       "url": "https://github.com/fossology/fossology/pull/3884",
@@ -2884,6 +2900,18 @@ export const fallbackGithubPRs = {
       "closedAt": "2026-09-24T05:14:54Z"
     },
     {
+      "id": "PR_kwDOA5AKIc8AAAABEjDBUA",
+      "title": "posix: rwlock: fix static initializer and lazy initialization race",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/119906",
+      "repository": {
+        "nameWithOwner": "zephyrproject-rtos/zephyr"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-09-22T08:46:53Z",
+      "mergedAt": "2026-12-10T08:14:44Z",
+      "closedAt": "2026-12-10T08:14:44Z"
+    },
+    {
       "id": "PR_kwDOAPIZOs8AAAABBljjyA",
       "title": "fix(api): pass authenticated user id to folder access checks",
       "url": "https://github.com/fossology/fossology/pull/3797",
@@ -3162,6 +3190,18 @@ export const fallbackGithubPRs = {
   ],
   "open": [
     {
+      "id": "PR_kwDOC8Dqbc8AAAABVa47OA",
+      "title": "fix(storage): read the contract audit log on SQL Server and page it in a stable order",
+      "url": "https://github.com/Apicurio/apicurio-registry/pull/11663",
+      "repository": {
+        "nameWithOwner": "Apicurio/apicurio-registry"
+      },
+      "state": "OPEN",
+      "createdAt": "2026-12-09T11:37:04Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
+    {
       "id": "PR_kwDOBVjvJ88AAAABU0gRwA",
       "title": "Add blog post: Same Query, Four Answers",
       "url": "https://github.com/Apicurio/apicurio.github.io/pull/142",
@@ -3330,18 +3370,6 @@ export const fallbackGithubPRs = {
       "closedAt": null
     },
     {
-      "id": "PR_kwDOC8Dqbc8AAAABGbCppw",
-      "title": "fix(storage): don't repeat the sort column in artifact search ORDER BY",
-      "url": "https://github.com/Apicurio/apicurio-registry/pull/10413",
-      "repository": {
-        "nameWithOwner": "Apicurio/apicurio-registry"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-10-03T10:49:26Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
       "id": "PR_kwDODSVGxs8AAAABEj0LYQ",
       "title": "frontend: HPA: Match metrics by identifier",
       "url": "https://github.com/kubernetes-sigs/headlamp/pull/7737",
@@ -3350,18 +3378,6 @@ export const fallbackGithubPRs = {
       },
       "state": "OPEN",
       "createdAt": "2026-09-22T10:24:25Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
-      "id": "PR_kwDOA5AKIc8AAAABEjDBUA",
-      "title": "posix: rwlock: fix static initializer and lazy initialization race",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/119906",
-      "repository": {
-        "nameWithOwner": "zephyrproject-rtos/zephyr"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-09-22T08:46:53Z",
       "mergedAt": null,
       "closedAt": null
     },
