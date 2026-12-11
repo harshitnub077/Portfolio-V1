@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 2030,
+  "totalContributions": 2031,
   "months": [
     {
       "name": "Jan"
@@ -1990,6 +1990,10 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-12-10",
+          "contributionCount": 1
+        },
+        {
+          "date": "2026-12-11",
           "contributionCount": 0
         }
       ]
@@ -3189,6 +3193,18 @@ export const fallbackGithubPRs = {
     }
   ],
   "open": [
+    {
+      "id": "PR_kwDOF_U7vs8AAAABV1beMA",
+      "title": "fix(scripts): keep the agreed Kagent exclusion when regenerating AllControls",
+      "url": "https://github.com/kubescape/regolibrary/pull/1081",
+      "repository": {
+        "nameWithOwner": "kubescape/regolibrary"
+      },
+      "state": "OPEN",
+      "createdAt": "2026-12-10T18:10:07Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
     {
       "id": "PR_kwDOC8Dqbc8AAAABVa47OA",
       "title": "fix(storage): read the contract audit log on SQL Server and page it in a stable order",
