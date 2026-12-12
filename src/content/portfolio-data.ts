@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 2031,
+  "totalContributions": 2035,
   "months": [
     {
       "name": "Jan"
@@ -1794,7 +1794,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-10-28",
-          "contributionCount": 25
+          "contributionCount": 26
         },
         {
           "date": "2026-10-29",
@@ -1994,7 +1994,11 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-12-11",
-          "contributionCount": 0
+          "contributionCount": 1
+        },
+        {
+          "date": "2026-12-12",
+          "contributionCount": 2
         }
       ]
     }
@@ -2003,6 +2007,18 @@ export const fallbackGithubContributions = {
 
 export const fallbackGithubPRs = {
   "merged": [
+    {
+      "id": "PR_kwDOF_U7vs8AAAABV1beMA",
+      "title": "fix(scripts): keep the agreed Kagent exclusion when regenerating AllControls",
+      "url": "https://github.com/kubescape/regolibrary/pull/1081",
+      "repository": {
+        "nameWithOwner": "kubescape/regolibrary"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-12-10T18:10:07Z",
+      "mergedAt": "2026-12-11T14:31:00Z",
+      "closedAt": "2026-12-11T14:31:00Z"
+    },
     {
       "id": "PR_kwDOH8_SWs8AAAABU7zKoQ",
       "title": "fix(rbac): let the scanner read Kagent Harnesses and SandboxTemplates under agentRuntimePosture",
@@ -2434,6 +2450,18 @@ export const fallbackGithubPRs = {
       "createdAt": "2026-11-02T15:33:02Z",
       "mergedAt": "2026-11-02T17:45:29Z",
       "closedAt": "2026-11-02T17:45:29Z"
+    },
+    {
+      "id": "PR_kwDOA5AKIc8AAAABLQfpgg",
+      "title": "posix: clock_selection: fix return codes and errno compliance",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123794",
+      "repository": {
+        "nameWithOwner": "zephyrproject-rtos/zephyr"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-10-28T12:28:11Z",
+      "mergedAt": "2026-12-11T18:17:57Z",
+      "closedAt": "2026-12-11T18:17:57Z"
     },
     {
       "id": "PR_kwDOF4-Lyc8AAAABKdsS8w",
@@ -3178,33 +3206,9 @@ export const fallbackGithubPRs = {
       "createdAt": "2026-04-28T09:46:58Z",
       "mergedAt": "2026-04-28T09:55:07Z",
       "closedAt": "2026-04-28T09:55:07Z"
-    },
-    {
-      "id": "PR_kwDORQrris7Ex_jZ",
-      "title": "Add dashboard performance analysis charts",
-      "url": "https://github.com/Aggarwalmansi/SectionD_Group17_electricityPerformanceMonitoring/pull/1",
-      "repository": {
-        "nameWithOwner": "Aggarwalmansi/SectionD_Group17_electricityPerformanceMonitoring"
-      },
-      "state": "MERGED",
-      "createdAt": "2026-02-19T05:18:04Z",
-      "mergedAt": "2026-02-19T05:18:15Z",
-      "closedAt": "2026-02-19T05:18:15Z"
     }
   ],
   "open": [
-    {
-      "id": "PR_kwDOF_U7vs8AAAABV1beMA",
-      "title": "fix(scripts): keep the agreed Kagent exclusion when regenerating AllControls",
-      "url": "https://github.com/kubescape/regolibrary/pull/1081",
-      "repository": {
-        "nameWithOwner": "kubescape/regolibrary"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-12-10T18:10:07Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
     {
       "id": "PR_kwDOC8Dqbc8AAAABVa47OA",
       "title": "fix(storage): read the contract audit log on SQL Server and page it in a stable order",
@@ -3298,18 +3302,6 @@ export const fallbackGithubPRs = {
       },
       "state": "OPEN",
       "createdAt": "2026-11-27T00:07:50Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
-      "id": "PR_kwDOA5AKIc8AAAABLQfpgg",
-      "title": "posix: clock_selection: fix return codes and errno compliance",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123794",
-      "repository": {
-        "nameWithOwner": "zephyrproject-rtos/zephyr"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-10-28T12:28:11Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -3410,18 +3402,6 @@ export const fallbackGithubPRs = {
       "closedAt": null
     },
     {
-      "id": "PR_kwDODSVGxs8AAAABBXmP_w",
-      "title": "backend: helm: Report failed status on install verification error",
-      "url": "https://github.com/kubernetes-sigs/headlamp/pull/7536",
-      "repository": {
-        "nameWithOwner": "kubernetes-sigs/headlamp"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-08-28T17:40:46Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
       "id": "PR_kwDODSVGxs8AAAABBPDxiA",
       "title": "backend: auth: Keep the cookie path single-slashed for a root base URL",
       "url": "https://github.com/kubernetes-sigs/headlamp/pull/7515",
@@ -3466,18 +3446,6 @@ export const fallbackGithubPRs = {
       },
       "state": "OPEN",
       "createdAt": "2026-08-21T19:15:45Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
-      "id": "PR_kwDODSVGxs768mwN",
-      "title": "backend: helm: Enforce 0o600 permissions on repository config",
-      "url": "https://github.com/kubernetes-sigs/headlamp/pull/6888",
-      "repository": {
-        "nameWithOwner": "kubernetes-sigs/headlamp"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-08-05T07:36:43Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -3772,6 +3740,18 @@ export const fallbackGithubPRs = {
       "closedAt": "2026-08-31T11:10:30Z"
     },
     {
+      "id": "PR_kwDODSVGxs8AAAABBXmP_w",
+      "title": "backend: helm: Report failed status on install verification error",
+      "url": "https://github.com/kubernetes-sigs/headlamp/pull/7536",
+      "repository": {
+        "nameWithOwner": "kubernetes-sigs/headlamp"
+      },
+      "state": "CLOSED",
+      "createdAt": "2026-08-28T17:40:46Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-11T17:58:19Z"
+    },
+    {
       "id": "PR_kwDODSVGxs8AAAABBUDDqw",
       "title": "backend: helm: Allow managing non-deployed and failed releases",
       "url": "https://github.com/kubernetes-sigs/headlamp/pull/7524",
@@ -3986,6 +3966,18 @@ export const fallbackGithubPRs = {
       "createdAt": "2026-08-05T07:36:47Z",
       "mergedAt": null,
       "closedAt": "2026-10-06T11:41:17Z"
+    },
+    {
+      "id": "PR_kwDODSVGxs768mwN",
+      "title": "backend: helm: Enforce 0o600 permissions on repository config",
+      "url": "https://github.com/kubernetes-sigs/headlamp/pull/6888",
+      "repository": {
+        "nameWithOwner": "kubernetes-sigs/headlamp"
+      },
+      "state": "CLOSED",
+      "createdAt": "2026-08-05T07:36:43Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-11T18:33:13Z"
     },
     {
       "id": "PR_kwDODSVGxs768DFR",
