@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 2035,
+  "totalContributions": 2013,
   "months": [
     {
       "name": "Jan"
@@ -306,38 +306,6 @@ export const fallbackGithubContributions = {
     }
   ],
   "weeks": [
-    {
-      "contributionDays": [
-        {
-          "date": "2025-12-07",
-          "contributionCount": 4
-        },
-        {
-          "date": "2025-12-08",
-          "contributionCount": 3
-        },
-        {
-          "date": "2025-12-09",
-          "contributionCount": 3
-        },
-        {
-          "date": "2025-12-10",
-          "contributionCount": 3
-        },
-        {
-          "date": "2025-12-11",
-          "contributionCount": 3
-        },
-        {
-          "date": "2025-12-12",
-          "contributionCount": 4
-        },
-        {
-          "date": "2025-12-13",
-          "contributionCount": 2
-        }
-      ]
-    },
     {
       "contributionDays": [
         {
@@ -1999,6 +1967,14 @@ export const fallbackGithubContributions = {
         {
           "date": "2026-12-12",
           "contributionCount": 2
+        }
+      ]
+    },
+    {
+      "contributionDays": [
+        {
+          "date": "2026-12-13",
+          "contributionCount": 0
         }
       ]
     }
