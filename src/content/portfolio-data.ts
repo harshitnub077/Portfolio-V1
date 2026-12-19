@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 2015,
+  "totalContributions": 2030,
   "months": [
     {
       "name": "Jan"
@@ -1474,7 +1474,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-08-26",
-          "contributionCount": 12
+          "contributionCount": 13
         },
         {
           "date": "2026-08-27",
@@ -1498,7 +1498,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-08-31",
-          "contributionCount": 7
+          "contributionCount": 10
         },
         {
           "date": "2026-09-01",
@@ -1686,7 +1686,7 @@ export const fallbackGithubContributions = {
       "contributionDays": [
         {
           "date": "2026-10-11",
-          "contributionCount": 19
+          "contributionCount": 20
         },
         {
           "date": "2026-10-12",
@@ -1710,7 +1710,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-10-17",
-          "contributionCount": 7
+          "contributionCount": 8
         }
       ]
     },
@@ -1726,7 +1726,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-10-20",
-          "contributionCount": 3
+          "contributionCount": 5
         },
         {
           "date": "2026-10-21",
@@ -1786,7 +1786,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-02",
-          "contributionCount": 18
+          "contributionCount": 19
         },
         {
           "date": "2026-11-03",
@@ -1806,7 +1806,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-07",
-          "contributionCount": 6
+          "contributionCount": 7
         }
       ]
     },
@@ -1858,11 +1858,11 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-18",
-          "contributionCount": 4
+          "contributionCount": 5
         },
         {
           "date": "2026-11-19",
-          "contributionCount": 14
+          "contributionCount": 15
         },
         {
           "date": "2026-11-20",
@@ -1886,7 +1886,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-24",
-          "contributionCount": 8
+          "contributionCount": 9
         },
         {
           "date": "2026-11-25",
@@ -1995,6 +1995,10 @@ export const fallbackGithubContributions = {
         {
           "date": "2026-12-18",
           "contributionCount": 0
+        },
+        {
+          "date": "2026-12-19",
+          "contributionCount": 2
         }
       ]
     }
@@ -2460,6 +2464,18 @@ export const fallbackGithubPRs = {
       "closedAt": "2026-12-11T18:17:57Z"
     },
     {
+      "id": "PR_kwDOA5AKIc8AAAABKd52eQ",
+      "title": "posix: features: fix _XOPEN_STREAMS definition and conformance value",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123462",
+      "repository": {
+        "nameWithOwner": "zephyrproject-rtos/zephyr"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-10-24T17:09:11Z",
+      "mergedAt": "2026-12-19T02:04:42Z",
+      "closedAt": "2026-12-19T02:04:42Z"
+    },
+    {
       "id": "PR_kwDOF4-Lyc8AAAABKdsS8w",
       "title": "fix(cel): use namespaceselector for binding scope matching (#4326)",
       "url": "https://github.com/kubescape/kubescape/pull/4327",
@@ -2556,6 +2572,18 @@ export const fallbackGithubPRs = {
       "closedAt": "2026-10-20T10:55:27Z"
     },
     {
+      "id": "PR_kwDOA5AKIc8AAAABJDQSnQ",
+      "title": "posix: timer: allow NULL evp, fix timer_getoverrun and validate parameters",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/122554",
+      "repository": {
+        "nameWithOwner": "zephyrproject-rtos/zephyr"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-10-17T17:31:51Z",
+      "mergedAt": "2026-12-19T02:04:36Z",
+      "closedAt": "2026-12-19T02:04:36Z"
+    },
+    {
       "id": "PR_kwDOH8_SWs8AAAABJDMTYg",
       "title": "feat(kubevuln): support Azure Workload Identity for ambient ACR auth",
       "url": "https://github.com/kubescape/helm-charts/pull/968",
@@ -2566,6 +2594,18 @@ export const fallbackGithubPRs = {
       "createdAt": "2026-10-17T17:22:57Z",
       "mergedAt": "2026-10-23T10:52:13Z",
       "closedAt": "2026-10-23T10:52:13Z"
+    },
+    {
+      "id": "PR_kwDOA5AKIc8AAAABHy_EeQ",
+      "title": "posix: semaphore: gate va_arg in sem_open and validate parameters",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/121805",
+      "repository": {
+        "nameWithOwner": "zephyrproject-rtos/zephyr"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-10-11T09:53:58Z",
+      "mergedAt": "2026-12-19T02:04:30Z",
+      "closedAt": "2026-12-19T02:04:30Z"
     },
     {
       "id": "PR_kwDOA5AKIc8AAAABHhRWNw",
@@ -2952,6 +2992,18 @@ export const fallbackGithubPRs = {
       "closedAt": "2026-09-28T08:06:50Z"
     },
     {
+      "id": "PR_kwDOA5AKIc8AAAABBb52JA",
+      "title": "posix: barrier: fix reuse race, return code and validate parameters",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/117759",
+      "repository": {
+        "nameWithOwner": "zephyrproject-rtos/zephyr"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-08-29T11:24:55Z",
+      "mergedAt": "2026-12-19T02:04:19Z",
+      "closedAt": "2026-12-19T02:04:19Z"
+    },
+    {
       "id": "PR_kwDODcZyiM8AAAABBUJK2Q",
       "title": "fix(data_model): correct JSONField and SetField handling in BaseDataModel.merge. Closes #3970",
       "url": "https://github.com/intelowlproject/IntelOwl/pull/3971",
@@ -3012,6 +3064,18 @@ export const fallbackGithubPRs = {
       "closedAt": "2026-10-02T22:38:42Z"
     },
     {
+      "id": "PR_kwDOA5AKIc8AAAABBBq0pw",
+      "title": "posix: mqueue: fix mq_open concurrency race and errno conformance",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/117413",
+      "repository": {
+        "nameWithOwner": "zephyrproject-rtos/zephyr"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-08-26T03:56:59Z",
+      "mergedAt": "2026-12-19T02:04:14Z",
+      "closedAt": "2026-12-19T02:04:14Z"
+    },
+    {
       "id": "PR_kwDOA5AKIc8AAAABBBoemg",
       "title": "tests: arch: arm_thread_swap: increase stack for no_optimizations",
       "url": "https://github.com/zephyrproject-rtos/zephyr/pull/117410",
@@ -3022,6 +3086,18 @@ export const fallbackGithubPRs = {
       "createdAt": "2026-08-26T03:47:48Z",
       "mergedAt": "2026-11-09T16:53:23Z",
       "closedAt": "2026-11-09T16:53:23Z"
+    },
+    {
+      "id": "PR_kwDOA5AKIc8AAAABAsed1g",
+      "title": "posix: run cleanup handlers on thread exit",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/117134",
+      "repository": {
+        "nameWithOwner": "zephyrproject-rtos/zephyr"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-08-23T09:41:14Z",
+      "mergedAt": "2026-12-19T02:04:08Z",
+      "closedAt": "2026-12-19T02:04:08Z"
     },
     {
       "id": "PR_kwDOA5AKIc8AAAABAlmHPg",
@@ -3130,81 +3206,21 @@ export const fallbackGithubPRs = {
       "createdAt": "2026-08-03T14:26:23Z",
       "mergedAt": "2026-08-08T19:21:28Z",
       "closedAt": "2026-08-08T19:21:28Z"
-    },
-    {
-      "id": "PR_kwDOA5AKIc7523To",
-      "title": "tests: kernel: fix -Wpointer-sign warnings",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/115178",
-      "repository": {
-        "nameWithOwner": "zephyrproject-rtos/zephyr"
-      },
-      "state": "MERGED",
-      "createdAt": "2026-08-03T06:30:59Z",
-      "mergedAt": "2026-08-13T17:15:12Z",
-      "closedAt": "2026-08-13T17:15:12Z"
-    },
-    {
-      "id": "PR_kwDOTe4hZ8739M6o",
-      "title": "feat: prototype implementation of wide arithmetic opcodes",
-      "url": "https://github.com/harshitnub077/WasmEdge/pull/1",
-      "repository": {
-        "nameWithOwner": "harshitnub077/WasmEdge"
-      },
-      "state": "MERGED",
-      "createdAt": "2026-07-29T11:37:11Z",
-      "mergedAt": "2026-07-31T12:49:19Z",
-      "closedAt": "2026-07-31T12:49:20Z"
-    },
-    {
-      "id": "PR_kwDOQvdms87hqJA7",
-      "title": "Main",
-      "url": "https://github.com/harshitnub077/Cognify/pull/2",
-      "repository": {
-        "nameWithOwner": "harshitnub077/Cognify"
-      },
-      "state": "MERGED",
-      "createdAt": "2026-06-02T06:07:11Z",
-      "mergedAt": "2026-06-02T06:07:26Z",
-      "closedAt": "2026-06-02T06:07:26Z"
-    },
-    {
-      "id": "PR_kwDOQvdms87cYGOO",
-      "title": "Main4",
-      "url": "https://github.com/harshitnub077/Cognify/pull/1",
-      "repository": {
-        "nameWithOwner": "harshitnub077/Cognify"
-      },
-      "state": "MERGED",
-      "createdAt": "2026-05-17T12:58:30Z",
-      "mergedAt": "2026-05-17T12:58:40Z",
-      "closedAt": "2026-05-17T12:58:40Z"
-    },
-    {
-      "id": "PR_kwDOBBiY487YJSKy",
-      "title": "Add harshitnub077 to Contributors list",
-      "url": "https://github.com/firstcontributions/first-contributions/pull/116560",
-      "repository": {
-        "nameWithOwner": "firstcontributions/first-contributions"
-      },
-      "state": "MERGED",
-      "createdAt": "2026-05-04T19:53:15Z",
-      "mergedAt": "2026-05-04T19:53:27Z",
-      "closedAt": "2026-05-04T19:53:27Z"
-    },
-    {
-      "id": "PR_kwDOR749wM7WR4rR",
-      "title": "fix: Resolve critical backend and frontend issues for production read…",
-      "url": "https://github.com/Omc12/sdse/pull/1",
-      "repository": {
-        "nameWithOwner": "Omc12/sdse"
-      },
-      "state": "MERGED",
-      "createdAt": "2026-04-28T09:46:58Z",
-      "mergedAt": "2026-04-28T09:55:07Z",
-      "closedAt": "2026-04-28T09:55:07Z"
     }
   ],
   "open": [
+    {
+      "id": "PR_kwDOQTA7Cs8AAAABYMc2aw",
+      "title": "zephyr: arch: arm: signal: alternate signal stacks",
+      "url": "https://github.com/cfriedt/posix-next/pull/169",
+      "repository": {
+        "nameWithOwner": "cfriedt/posix-next"
+      },
+      "state": "OPEN",
+      "createdAt": "2026-12-19T02:55:57Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
     {
       "id": "PR_kwDOC8Dqbc8AAAABVa47OA",
       "title": "fix(storage): read the contract audit log on SQL Server and page it in a stable order",
@@ -3302,18 +3318,6 @@ export const fallbackGithubPRs = {
       "closedAt": null
     },
     {
-      "id": "PR_kwDOA5AKIc8AAAABKd52eQ",
-      "title": "posix: features: fix _XOPEN_STREAMS definition and conformance value",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123462",
-      "repository": {
-        "nameWithOwner": "zephyrproject-rtos/zephyr"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-10-24T17:09:11Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
       "id": "PR_kwDOSCN1vs8AAAABKQLQkQ",
       "title": "Deploy creates and configures the Hugging Face Space itself",
       "url": "https://github.com/harshitnub077/NotForgotten/pull/4",
@@ -3334,30 +3338,6 @@ export const fallbackGithubPRs = {
       },
       "state": "OPEN",
       "createdAt": "2026-10-21T10:18:18Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
-      "id": "PR_kwDOA5AKIc8AAAABJDQSnQ",
-      "title": "posix: timer: allow NULL evp, fix timer_getoverrun and validate parameters",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/122554",
-      "repository": {
-        "nameWithOwner": "zephyrproject-rtos/zephyr"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-10-17T17:31:51Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
-      "id": "PR_kwDOA5AKIc8AAAABHy_EeQ",
-      "title": "posix: semaphore: gate va_arg in sem_open and validate parameters",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/121805",
-      "repository": {
-        "nameWithOwner": "zephyrproject-rtos/zephyr"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-10-11T09:53:58Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -3386,18 +3366,6 @@ export const fallbackGithubPRs = {
       "closedAt": null
     },
     {
-      "id": "PR_kwDOA5AKIc8AAAABBb52JA",
-      "title": "posix: barrier: fix reuse race, return code and validate parameters",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/117759",
-      "repository": {
-        "nameWithOwner": "zephyrproject-rtos/zephyr"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-08-29T11:24:55Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
       "id": "PR_kwDODSVGxs8AAAABBPDxiA",
       "title": "backend: auth: Keep the cookie path single-slashed for a root base URL",
       "url": "https://github.com/kubernetes-sigs/headlamp/pull/7515",
@@ -3406,30 +3374,6 @@ export const fallbackGithubPRs = {
       },
       "state": "OPEN",
       "createdAt": "2026-08-27T16:50:23Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
-      "id": "PR_kwDOA5AKIc8AAAABBBq0pw",
-      "title": "posix: mqueue: fix mq_open concurrency race and errno conformance",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/117413",
-      "repository": {
-        "nameWithOwner": "zephyrproject-rtos/zephyr"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-08-26T03:56:59Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
-      "id": "PR_kwDOA5AKIc8AAAABAsed1g",
-      "title": "posix: run cleanup handlers on thread exit",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/117134",
-      "repository": {
-        "nameWithOwner": "zephyrproject-rtos/zephyr"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-08-23T09:41:14Z",
       "mergedAt": null,
       "closedAt": null
     },
@@ -3466,18 +3410,6 @@ export const fallbackGithubPRs = {
       },
       "state": "OPEN",
       "createdAt": "2026-08-04T13:57:33Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
-      "id": "PR_kwDOA5AKIc75Hl4Z",
-      "title": "posix: isolate non-portable pthread APIs under CONFIG_POSIX_NON_PORTABLE",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/115085",
-      "repository": {
-        "nameWithOwner": "zephyrproject-rtos/zephyr"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-07-31T17:00:33Z",
       "mergedAt": null,
       "closedAt": null
     }
