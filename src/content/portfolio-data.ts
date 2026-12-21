@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 2006,
+  "totalContributions": 2007,
   "months": [
     {
       "name": "Jan"
@@ -1974,6 +1974,10 @@ export const fallbackGithubContributions = {
       "contributionDays": [
         {
           "date": "2026-12-20",
+          "contributionCount": 1
+        },
+        {
+          "date": "2026-12-21",
           "contributionCount": 0
         }
       ]
