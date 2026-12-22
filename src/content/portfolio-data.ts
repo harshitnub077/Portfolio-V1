@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 2007,
+  "totalContributions": 2008,
   "months": [
     {
       "name": "Jan"
@@ -1978,6 +1978,10 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-12-21",
+          "contributionCount": 1
+        },
+        {
+          "date": "2026-12-22",
           "contributionCount": 0
         }
       ]
@@ -3189,6 +3193,18 @@ export const fallbackGithubPRs = {
     }
   ],
   "open": [
+    {
+      "id": "PR_kwDOF_U7vs8AAAABYlhJGw",
+      "title": "feat(rules): add C-0326 kagent-plaintext-upstream-endpoint",
+      "url": "https://github.com/kubescape/regolibrary/pull/1132",
+      "repository": {
+        "nameWithOwner": "kubescape/regolibrary"
+      },
+      "state": "OPEN",
+      "createdAt": "2026-12-21T04:09:15Z",
+      "mergedAt": null,
+      "closedAt": null
+    },
     {
       "id": "PR_kwDOQTA7Cs8AAAABYMc2aw",
       "title": "zephyr: arch: arm: signal: alternate signal stacks",
