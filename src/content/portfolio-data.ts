@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 2009,
+  "totalContributions": 2018,
   "months": [
     {
       "name": "Jan"
@@ -1438,7 +1438,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-08-25",
-          "contributionCount": 17
+          "contributionCount": 18
         },
         {
           "date": "2026-08-26",
@@ -1530,7 +1530,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-09-14",
-          "contributionCount": 47
+          "contributionCount": 48
         },
         {
           "date": "2026-09-15",
@@ -1566,7 +1566,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-09-22",
-          "contributionCount": 43
+          "contributionCount": 44
         },
         {
           "date": "2026-09-23",
@@ -1654,7 +1654,7 @@ export const fallbackGithubContributions = {
       "contributionDays": [
         {
           "date": "2026-10-11",
-          "contributionCount": 20
+          "contributionCount": 21
         },
         {
           "date": "2026-10-12",
@@ -1730,7 +1730,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-10-28",
-          "contributionCount": 26
+          "contributionCount": 27
         },
         {
           "date": "2026-10-29",
@@ -1790,7 +1790,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-10",
-          "contributionCount": 4
+          "contributionCount": 6
         },
         {
           "date": "2026-11-11",
@@ -1866,7 +1866,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-11-27",
-          "contributionCount": 18
+          "contributionCount": 19
         },
         {
           "date": "2026-11-28",
@@ -1991,6 +1991,10 @@ export const fallbackGithubContributions = {
         {
           "date": "2026-12-24",
           "contributionCount": 0
+        },
+        {
+          "date": "2026-12-25",
+          "contributionCount": 1
         }
       ]
     }
@@ -3214,18 +3218,6 @@ export const fallbackGithubPRs = {
       "closedAt": null
     },
     {
-      "id": "PR_kwDOQTA7Cs8AAAABYMc2aw",
-      "title": "zephyr: arch: arm: signal: alternate signal stacks",
-      "url": "https://github.com/cfriedt/posix-next/pull/169",
-      "repository": {
-        "nameWithOwner": "cfriedt/posix-next"
-      },
-      "state": "OPEN",
-      "createdAt": "2026-12-19T02:55:57Z",
-      "mergedAt": null,
-      "closedAt": null
-    },
-    {
       "id": "PR_kwDOC8Dqbc8AAAABVa47OA",
       "title": "fix(storage): read the contract audit log on SQL Server and page it in a stable order",
       "url": "https://github.com/Apicurio/apicurio-registry/pull/11663",
@@ -3419,6 +3411,18 @@ export const fallbackGithubPRs = {
     }
   ],
   "closed": [
+    {
+      "id": "PR_kwDOQTA7Cs8AAAABYMc2aw",
+      "title": "zephyr: arch: arm: signal: alternate signal stacks",
+      "url": "https://github.com/cfriedt/posix-next/pull/169",
+      "repository": {
+        "nameWithOwner": "cfriedt/posix-next"
+      },
+      "state": "CLOSED",
+      "createdAt": "2026-12-19T02:55:57Z",
+      "mergedAt": null,
+      "closedAt": "2026-12-24T12:41:51Z"
+    },
     {
       "id": "PR_kwDOSbZLOs8AAAABSla-mw",
       "title": "proposal(kagent): address #44 follow-up points",
