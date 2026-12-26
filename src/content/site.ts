@@ -101,7 +101,7 @@ export const projects: Project[] = [
     built: [
       "OCR that falls back from Gemini to Llama 3.2 Vision to offline Tesseract, so it still works without a connection.",
       "Scale recovered from a reference card in the photo, which turns pixels into millimetres.",
-      "Packaging law written as a rules engine. Every verdict cites the rule and carries its measurement uncertainty, and 22 tests cover it.",
+      "Packaging law written as a rules engine. Every verdict cites the rule and carries its measurement uncertainty, and 82 tests cover it.",
     ],
     learned: "A verdict without an error bar doesn’t survive an appeal. Uncertainty had to be part of the answer, not a footnote.",
   },
