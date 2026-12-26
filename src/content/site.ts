@@ -6,8 +6,8 @@ export const profile = {
   role: "AI/ML engineer and WorldQuant research consultant",
   email: "harshitkudhial@gmail.com",
   resume: "/Harshit-Kudhial-Resume.pdf",
-  intro:
-    "I’m an AI/ML engineer in Delhi and a research consultant at WorldQuant. I build models, RAG systems and trading signals, then try hard to break them before anyone relies on them.",
+  intro: "AI/ML engineer in Delhi. Research consultant at WorldQuant.",
+  statement: "I train models, build RAG systems and hunt for trading signals. Then I try hard to break them. What survives, ships.",
 };
 
 export const links = [
@@ -29,7 +29,7 @@ export const sections = [
 export const worldquant = {
   dates: "Research Consultant, November 2026 to now, remote",
   facts: [
-    { figure: "205+", text: "alphas submitted since September 2026, each one past the Sharpe, turnover and correlation checks" },
+    { figure: "205+", text: "alphas submitted since September 2026, each past the Sharpe, turnover and correlation checks" },
     { figure: "Top 1%", text: "of 16,175 entrants in the CAC2026 competition" },
     { figure: "Gold", text: "level reached in the WorldQuant Challenge", href: "/work/worldquant-gold.webp", link: "See the certificate" },
   ],

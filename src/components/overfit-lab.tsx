@@ -161,11 +161,11 @@ export function OverfitLab() {
           <dd>{open ? signed(result.after) : "?"}</dd>
         </div>
         {open ? (
-          <button type="button" className="btn btn-light" onClick={again}>
+          <button type="button" className="btn" onClick={again}>
             Try another batch
           </button>
         ) : (
-          <button type="button" className="btn btn-light" onClick={reveal}>
+          <button type="button" className="btn" onClick={reveal}>
             Open the seal
           </button>
         )}

@@ -15,7 +15,7 @@ export function CopyEmail({ email }: { email: string }) {
     setTimeout(() => setState("idle"), 2200);
   };
   return (
-    <button type="button" className="btn btn-line" onClick={copy}>
+    <button type="button" className="btn" onClick={copy}>
       {state === "copied" ? <Check aria-hidden="true" /> : <Copy aria-hidden="true" />}
       <span aria-live="polite">{state === "copied" ? "Copied" : state === "failed" ? "Couldn’t copy" : "Copy address"}</span>
     </button>

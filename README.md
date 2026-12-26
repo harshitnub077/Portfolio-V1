@@ -1,6 +1,6 @@
 # Harshit Kudhial, portfolio
 
-Personal site at [portfolio-ftw.vercel.app](https://portfolio-ftw.vercel.app). Next.js 15 (App Router), TypeScript, plain CSS.
+Personal site at [portfolio-ftw.vercel.app](https://portfolio-ftw.vercel.app). Next.js 15 (App Router), TypeScript, plain CSS, GSAP, Lenis and raw WebGL.
 
 ```bash
 npm install
@@ -13,9 +13,14 @@ npm run dev
 |---|---|
 | Any text, project, job, award or link | `src/content/site.ts` |
 | Colours, type and layout | `src/app/globals.css` (tokens at the top) |
+| Scroll choreography (GSAP) | `src/components/home-motion.tsx`, in page order |
+| Particle scene (WebGL) | `src/components/stage.tsx`; the shapes are in `src/lib/shapes.ts` |
+| Menu, page curtain, smooth scroll | `src/components/shell.tsx` |
 | Small project drawings | `src/components/pictures.tsx` |
 | Résumé | `public/Harshit-Kudhial-Resume.pdf` |
-| Hero artwork | `public/art/` (`*-front.webp` is the cutout that sits in front of the name) |
+
+The samurai is `public/art/samurai.bin`, 26,000 points sampled from the artwork by `node scripts/samurai-points.mjs`.
+With "reduce motion" switched on, nothing is pinned or animated and every section is simply readable.
 
 ## GitHub numbers
 

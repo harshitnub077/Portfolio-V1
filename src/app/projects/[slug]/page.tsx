@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
+import { CaseMotion } from "@/components/case-motion";
 import { Contact } from "@/components/contact";
 import { ProjectPicture } from "@/components/pictures";
+import { Stretch } from "@/components/stretch";
 import { projects } from "@/content/site";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -29,28 +31,28 @@ export default async function ProjectPage({ params }: Props) {
     <>
       <article className="case">
         <header>
-          <div className="wrap">
-            <Link href="/#projects" className="back">
-              <ArrowLeft aria-hidden="true" /> All projects
-            </Link>
-            <h1>{project.name}</h1>
-            <p>{project.line}</p>
-            <div className="row">
-              {project.demo && (
-                <a className="btn btn-solid" href={project.demo} target="_blank" rel="noopener noreferrer">
-                  Open the demo <ArrowUpRight aria-hidden="true" />
-                </a>
-              )}
-              <a className={`btn ${project.demo ? "btn-line" : "btn-solid"}`} href={project.repo} target="_blank" rel="noopener noreferrer">
-                Read the code <ArrowUpRight aria-hidden="true" />
+          <Link href="/#projects" className="back">
+            <ArrowLeft aria-hidden="true" /> All projects
+          </Link>
+          <h1>
+            <Stretch text={project.name} />
+          </h1>
+          <p>{project.line}</p>
+          <div className="case-links">
+            {project.demo && (
+              <a className="btn" href={project.demo} target="_blank" rel="noopener noreferrer">
+                Open the demo <ArrowUpRight aria-hidden="true" />
               </a>
-            </div>
+            )}
+            <a className="btn" href={project.repo} target="_blank" rel="noopener noreferrer">
+              Read the code <ArrowUpRight aria-hidden="true" />
+            </a>
           </div>
         </header>
-        <div className="wrap case-body">
-          <div className={`project-picture picture-${project.slug}`}>
-            <ProjectPicture slug={project.slug} />
-          </div>
+        <div className="case-picture">
+          <ProjectPicture slug={project.slug} />
+        </div>
+        <div className="case-body">
           <div className="case-text">
             <h2>The problem</h2>
             <p>{project.problem}</p>
@@ -63,30 +65,28 @@ export default async function ProjectPage({ params }: Props) {
             <h2>What it taught me</h2>
             <p>{project.learned}</p>
           </div>
-          <dl className="case-facts">
+          <dl>
             <div>
               <dt>When</dt>
               <dd>{project.when}</dd>
             </div>
-            {project.team && (
-              <div>
-                <dt>Made with</dt>
-                <dd>{project.team}</dd>
-              </div>
-            )}
+            <div>
+              <dt>Made with</dt>
+              <dd>{project.team}</dd>
+            </div>
             <div>
               <dt>Built on</dt>
               <dd>{project.stack.join(", ")}</dd>
             </div>
           </dl>
         </div>
-        <Link href={`/projects/${next.slug}`} className="next">
-          <span className="wrap">
-            Next: {next.name} <ArrowRight aria-hidden="true" />
-          </span>
+        <Link href={`/projects/${next.slug}`} className="next" data-cursor="Next">
+          <span>{next.name}</span>
+          <ArrowRight aria-hidden="true" />
         </Link>
       </article>
       <Contact />
+      <CaseMotion />
     </>
   );
 }

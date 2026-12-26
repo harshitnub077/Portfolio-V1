@@ -65,7 +65,7 @@ export function PullRequests({ prs }: { prs: PullRequest[] }) {
         ))}
       </ul>
       {matching.length > FIRST && (
-        <button type="button" className="btn btn-line" onClick={() => setAll((v) => !v)}>
+        <button type="button" className="btn" onClick={() => setAll((v) => !v)}>
           {all ? "Show fewer" : `Show all ${matching.length}`}
         </button>
       )}
