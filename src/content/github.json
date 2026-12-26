@@ -1,0 +1,2284 @@
+{
+ "syncedAt": "2026-12-26T13:37:31.242Z",
+ "total": 2055,
+ "days": [
+  {
+   "date": "2025-12-21",
+   "count": 4
+  },
+  {
+   "date": "2025-12-22",
+   "count": 3
+  },
+  {
+   "date": "2025-12-23",
+   "count": 4
+  },
+  {
+   "date": "2025-12-24",
+   "count": 0
+  },
+  {
+   "date": "2025-12-25",
+   "count": 0
+  },
+  {
+   "date": "2025-12-26",
+   "count": 2
+  },
+  {
+   "date": "2025-12-27",
+   "count": 26
+  },
+  {
+   "date": "2025-12-28",
+   "count": 4
+  },
+  {
+   "date": "2025-12-29",
+   "count": 1
+  },
+  {
+   "date": "2025-12-30",
+   "count": 2
+  },
+  {
+   "date": "2025-12-31",
+   "count": 2
+  },
+  {
+   "date": "2026-01-01",
+   "count": 0
+  },
+  {
+   "date": "2026-01-02",
+   "count": 1
+  },
+  {
+   "date": "2026-01-03",
+   "count": 0
+  },
+  {
+   "date": "2026-01-04",
+   "count": 2
+  },
+  {
+   "date": "2026-01-05",
+   "count": 0
+  },
+  {
+   "date": "2026-01-06",
+   "count": 0
+  },
+  {
+   "date": "2026-01-07",
+   "count": 3
+  },
+  {
+   "date": "2026-01-08",
+   "count": 1
+  },
+  {
+   "date": "2026-01-09",
+   "count": 1
+  },
+  {
+   "date": "2026-01-10",
+   "count": 0
+  },
+  {
+   "date": "2026-01-11",
+   "count": 0
+  },
+  {
+   "date": "2026-01-12",
+   "count": 0
+  },
+  {
+   "date": "2026-01-13",
+   "count": 0
+  },
+  {
+   "date": "2026-01-14",
+   "count": 1
+  },
+  {
+   "date": "2026-01-15",
+   "count": 0
+  },
+  {
+   "date": "2026-01-16",
+   "count": 1
+  },
+  {
+   "date": "2026-01-17",
+   "count": 0
+  },
+  {
+   "date": "2026-01-18",
+   "count": 0
+  },
+  {
+   "date": "2026-01-19",
+   "count": 0
+  },
+  {
+   "date": "2026-01-20",
+   "count": 0
+  },
+  {
+   "date": "2026-01-21",
+   "count": 0
+  },
+  {
+   "date": "2026-01-22",
+   "count": 0
+  },
+  {
+   "date": "2026-01-23",
+   "count": 1
+  },
+  {
+   "date": "2026-01-24",
+   "count": 10
+  },
+  {
+   "date": "2026-01-25",
+   "count": 0
+  },
+  {
+   "date": "2026-01-26",
+   "count": 23
+  },
+  {
+   "date": "2026-01-27",
+   "count": 0
+  },
+  {
+   "date": "2026-01-28",
+   "count": 0
+  },
+  {
+   "date": "2026-01-29",
+   "count": 1
+  },
+  {
+   "date": "2026-01-30",
+   "count": 1
+  },
+  {
+   "date": "2026-01-31",
+   "count": 0
+  },
+  {
+   "date": "2026-02-01",
+   "count": 0
+  },
+  {
+   "date": "2026-02-02",
+   "count": 1
+  },
+  {
+   "date": "2026-02-03",
+   "count": 0
+  },
+  {
+   "date": "2026-02-04",
+   "count": 0
+  },
+  {
+   "date": "2026-02-05",
+   "count": 0
+  },
+  {
+   "date": "2026-02-06",
+   "count": 1
+  },
+  {
+   "date": "2026-02-07",
+   "count": 0
+  },
+  {
+   "date": "2026-02-08",
+   "count": 0
+  },
+  {
+   "date": "2026-02-09",
+   "count": 0
+  },
+  {
+   "date": "2026-02-10",
+   "count": 0
+  },
+  {
+   "date": "2026-02-11",
+   "count": 0
+  },
+  {
+   "date": "2026-02-12",
+   "count": 0
+  },
+  {
+   "date": "2026-02-13",
+   "count": 1
+  },
+  {
+   "date": "2026-02-14",
+   "count": 1
+  },
+  {
+   "date": "2026-02-15",
+   "count": 6
+  },
+  {
+   "date": "2026-02-16",
+   "count": 12
+  },
+  {
+   "date": "2026-02-17",
+   "count": 15
+  },
+  {
+   "date": "2026-02-18",
+   "count": 1
+  },
+  {
+   "date": "2026-02-19",
+   "count": 3
+  },
+  {
+   "date": "2026-02-20",
+   "count": 1
+  },
+  {
+   "date": "2026-02-21",
+   "count": 2
+  },
+  {
+   "date": "2026-02-22",
+   "count": 2
+  },
+  {
+   "date": "2026-02-23",
+   "count": 5
+  },
+  {
+   "date": "2026-02-24",
+   "count": 11
+  },
+  {
+   "date": "2026-02-25",
+   "count": 2
+  },
+  {
+   "date": "2026-02-26",
+   "count": 2
+  },
+  {
+   "date": "2026-02-27",
+   "count": 2
+  },
+  {
+   "date": "2026-02-28",
+   "count": 0
+  },
+  {
+   "date": "2026-03-01",
+   "count": 4
+  },
+  {
+   "date": "2026-03-02",
+   "count": 1
+  },
+  {
+   "date": "2026-03-03",
+   "count": 2
+  },
+  {
+   "date": "2026-03-04",
+   "count": 4
+  },
+  {
+   "date": "2026-03-05",
+   "count": 0
+  },
+  {
+   "date": "2026-03-06",
+   "count": 2
+  },
+  {
+   "date": "2026-03-07",
+   "count": 0
+  },
+  {
+   "date": "2026-03-08",
+   "count": 0
+  },
+  {
+   "date": "2026-03-09",
+   "count": 2
+  },
+  {
+   "date": "2026-03-10",
+   "count": 0
+  },
+  {
+   "date": "2026-03-11",
+   "count": 0
+  },
+  {
+   "date": "2026-03-12",
+   "count": 1
+  },
+  {
+   "date": "2026-03-13",
+   "count": 1
+  },
+  {
+   "date": "2026-03-14",
+   "count": 1
+  },
+  {
+   "date": "2026-03-15",
+   "count": 25
+  },
+  {
+   "date": "2026-03-16",
+   "count": 1
+  },
+  {
+   "date": "2026-03-17",
+   "count": 0
+  },
+  {
+   "date": "2026-03-18",
+   "count": 4
+  },
+  {
+   "date": "2026-03-19",
+   "count": 6
+  },
+  {
+   "date": "2026-03-20",
+   "count": 2
+  },
+  {
+   "date": "2026-03-21",
+   "count": 1
+  },
+  {
+   "date": "2026-03-22",
+   "count": 0
+  },
+  {
+   "date": "2026-03-23",
+   "count": 1
+  },
+  {
+   "date": "2026-03-24",
+   "count": 0
+  },
+  {
+   "date": "2026-03-25",
+   "count": 2
+  },
+  {
+   "date": "2026-03-26",
+   "count": 1
+  },
+  {
+   "date": "2026-03-27",
+   "count": 4
+  },
+  {
+   "date": "2026-03-28",
+   "count": 13
+  },
+  {
+   "date": "2026-03-29",
+   "count": 0
+  },
+  {
+   "date": "2026-03-30",
+   "count": 1
+  },
+  {
+   "date": "2026-03-31",
+   "count": 2
+  },
+  {
+   "date": "2026-04-01",
+   "count": 6
+  },
+  {
+   "date": "2026-04-02",
+   "count": 1
+  },
+  {
+   "date": "2026-04-03",
+   "count": 1
+  },
+  {
+   "date": "2026-04-04",
+   "count": 17
+  },
+  {
+   "date": "2026-04-05",
+   "count": 2
+  },
+  {
+   "date": "2026-04-06",
+   "count": 2
+  },
+  {
+   "date": "2026-04-07",
+   "count": 16
+  },
+  {
+   "date": "2026-04-08",
+   "count": 10
+  },
+  {
+   "date": "2026-04-09",
+   "count": 13
+  },
+  {
+   "date": "2026-04-10",
+   "count": 14
+  },
+  {
+   "date": "2026-04-11",
+   "count": 12
+  },
+  {
+   "date": "2026-04-12",
+   "count": 16
+  },
+  {
+   "date": "2026-04-13",
+   "count": 7
+  },
+  {
+   "date": "2026-04-14",
+   "count": 4
+  },
+  {
+   "date": "2026-04-15",
+   "count": 5
+  },
+  {
+   "date": "2026-04-16",
+   "count": 3
+  },
+  {
+   "date": "2026-04-17",
+   "count": 16
+  },
+  {
+   "date": "2026-04-18",
+   "count": 10
+  },
+  {
+   "date": "2026-04-19",
+   "count": 16
+  },
+  {
+   "date": "2026-04-20",
+   "count": 3
+  },
+  {
+   "date": "2026-04-21",
+   "count": 8
+  },
+  {
+   "date": "2026-04-22",
+   "count": 2
+  },
+  {
+   "date": "2026-04-23",
+   "count": 3
+  },
+  {
+   "date": "2026-04-24",
+   "count": 2
+  },
+  {
+   "date": "2026-04-25",
+   "count": 1
+  },
+  {
+   "date": "2026-04-26",
+   "count": 3
+  },
+  {
+   "date": "2026-04-27",
+   "count": 5
+  },
+  {
+   "date": "2026-04-28",
+   "count": 2
+  },
+  {
+   "date": "2026-04-29",
+   "count": 4
+  },
+  {
+   "date": "2026-04-30",
+   "count": 6
+  },
+  {
+   "date": "2026-05-01",
+   "count": 0
+  },
+  {
+   "date": "2026-05-02",
+   "count": 2
+  },
+  {
+   "date": "2026-05-03",
+   "count": 1
+  },
+  {
+   "date": "2026-05-04",
+   "count": 1
+  },
+  {
+   "date": "2026-05-05",
+   "count": 2
+  },
+  {
+   "date": "2026-05-06",
+   "count": 4
+  },
+  {
+   "date": "2026-05-07",
+   "count": 1
+  },
+  {
+   "date": "2026-05-08",
+   "count": 1
+  },
+  {
+   "date": "2026-05-09",
+   "count": 8
+  },
+  {
+   "date": "2026-05-10",
+   "count": 9
+  },
+  {
+   "date": "2026-05-11",
+   "count": 9
+  },
+  {
+   "date": "2026-05-12",
+   "count": 9
+  },
+  {
+   "date": "2026-05-13",
+   "count": 7
+  },
+  {
+   "date": "2026-05-14",
+   "count": 8
+  },
+  {
+   "date": "2026-05-15",
+   "count": 7
+  },
+  {
+   "date": "2026-05-16",
+   "count": 8
+  },
+  {
+   "date": "2026-05-17",
+   "count": 12
+  },
+  {
+   "date": "2026-05-18",
+   "count": 3
+  },
+  {
+   "date": "2026-05-19",
+   "count": 6
+  },
+  {
+   "date": "2026-05-20",
+   "count": 6
+  },
+  {
+   "date": "2026-05-21",
+   "count": 4
+  },
+  {
+   "date": "2026-05-22",
+   "count": 6
+  },
+  {
+   "date": "2026-05-23",
+   "count": 6
+  },
+  {
+   "date": "2026-05-24",
+   "count": 6
+  },
+  {
+   "date": "2026-05-25",
+   "count": 15
+  },
+  {
+   "date": "2026-05-26",
+   "count": 14
+  },
+  {
+   "date": "2026-05-27",
+   "count": 12
+  },
+  {
+   "date": "2026-05-28",
+   "count": 12
+  },
+  {
+   "date": "2026-05-29",
+   "count": 14
+  },
+  {
+   "date": "2026-05-30",
+   "count": 12
+  },
+  {
+   "date": "2026-05-31",
+   "count": 17
+  },
+  {
+   "date": "2026-06-01",
+   "count": 33
+  },
+  {
+   "date": "2026-06-02",
+   "count": 17
+  },
+  {
+   "date": "2026-06-03",
+   "count": 17
+  },
+  {
+   "date": "2026-06-04",
+   "count": 2
+  },
+  {
+   "date": "2026-06-05",
+   "count": 1
+  },
+  {
+   "date": "2026-06-06",
+   "count": 17
+  },
+  {
+   "date": "2026-06-07",
+   "count": 4
+  },
+  {
+   "date": "2026-06-08",
+   "count": 2
+  },
+  {
+   "date": "2026-06-09",
+   "count": 2
+  },
+  {
+   "date": "2026-06-10",
+   "count": 6
+  },
+  {
+   "date": "2026-06-11",
+   "count": 3
+  },
+  {
+   "date": "2026-06-12",
+   "count": 17
+  },
+  {
+   "date": "2026-06-13",
+   "count": 45
+  },
+  {
+   "date": "2026-06-14",
+   "count": 3
+  },
+  {
+   "date": "2026-06-15",
+   "count": 4
+  },
+  {
+   "date": "2026-06-16",
+   "count": 3
+  },
+  {
+   "date": "2026-06-17",
+   "count": 3
+  },
+  {
+   "date": "2026-06-18",
+   "count": 5
+  },
+  {
+   "date": "2026-06-19",
+   "count": 12
+  },
+  {
+   "date": "2026-06-20",
+   "count": 2
+  },
+  {
+   "date": "2026-06-21",
+   "count": 1
+  },
+  {
+   "date": "2026-06-22",
+   "count": 2
+  },
+  {
+   "date": "2026-06-23",
+   "count": 1
+  },
+  {
+   "date": "2026-06-24",
+   "count": 0
+  },
+  {
+   "date": "2026-06-25",
+   "count": 1
+  },
+  {
+   "date": "2026-06-26",
+   "count": 1
+  },
+  {
+   "date": "2026-06-27",
+   "count": 0
+  },
+  {
+   "date": "2026-06-28",
+   "count": 5
+  },
+  {
+   "date": "2026-06-29",
+   "count": 10
+  },
+  {
+   "date": "2026-06-30",
+   "count": 2
+  },
+  {
+   "date": "2026-07-01",
+   "count": 0
+  },
+  {
+   "date": "2026-07-02",
+   "count": 0
+  },
+  {
+   "date": "2026-07-03",
+   "count": 1
+  },
+  {
+   "date": "2026-07-04",
+   "count": 1
+  },
+  {
+   "date": "2026-07-05",
+   "count": 0
+  },
+  {
+   "date": "2026-07-06",
+   "count": 0
+  },
+  {
+   "date": "2026-07-07",
+   "count": 1
+  },
+  {
+   "date": "2026-07-08",
+   "count": 0
+  },
+  {
+   "date": "2026-07-09",
+   "count": 0
+  },
+  {
+   "date": "2026-07-10",
+   "count": 1
+  },
+  {
+   "date": "2026-07-11",
+   "count": 1
+  },
+  {
+   "date": "2026-07-12",
+   "count": 4
+  },
+  {
+   "date": "2026-07-13",
+   "count": 0
+  },
+  {
+   "date": "2026-07-14",
+   "count": 1
+  },
+  {
+   "date": "2026-07-15",
+   "count": 27
+  },
+  {
+   "date": "2026-07-16",
+   "count": 1
+  },
+  {
+   "date": "2026-07-17",
+   "count": 1
+  },
+  {
+   "date": "2026-07-18",
+   "count": 2
+  },
+  {
+   "date": "2026-07-19",
+   "count": 2
+  },
+  {
+   "date": "2026-07-20",
+   "count": 3
+  },
+  {
+   "date": "2026-07-21",
+   "count": 4
+  },
+  {
+   "date": "2026-07-22",
+   "count": 3
+  },
+  {
+   "date": "2026-07-23",
+   "count": 2
+  },
+  {
+   "date": "2026-07-24",
+   "count": 2
+  },
+  {
+   "date": "2026-07-25",
+   "count": 1
+  },
+  {
+   "date": "2026-07-26",
+   "count": 2
+  },
+  {
+   "date": "2026-07-27",
+   "count": 3
+  },
+  {
+   "date": "2026-07-28",
+   "count": 1
+  },
+  {
+   "date": "2026-07-29",
+   "count": 8
+  },
+  {
+   "date": "2026-07-30",
+   "count": 1
+  },
+  {
+   "date": "2026-07-31",
+   "count": 3
+  },
+  {
+   "date": "2026-08-01",
+   "count": 1
+  },
+  {
+   "date": "2026-08-02",
+   "count": 1
+  },
+  {
+   "date": "2026-08-03",
+   "count": 3
+  },
+  {
+   "date": "2026-08-04",
+   "count": 10
+  },
+  {
+   "date": "2026-08-05",
+   "count": 13
+  },
+  {
+   "date": "2026-08-06",
+   "count": 5
+  },
+  {
+   "date": "2026-08-07",
+   "count": 3
+  },
+  {
+   "date": "2026-08-08",
+   "count": 7
+  },
+  {
+   "date": "2026-08-09",
+   "count": 6
+  },
+  {
+   "date": "2026-08-10",
+   "count": 4
+  },
+  {
+   "date": "2026-08-11",
+   "count": 7
+  },
+  {
+   "date": "2026-08-12",
+   "count": 2
+  },
+  {
+   "date": "2026-08-13",
+   "count": 1
+  },
+  {
+   "date": "2026-08-14",
+   "count": 2
+  },
+  {
+   "date": "2026-08-15",
+   "count": 1
+  },
+  {
+   "date": "2026-08-16",
+   "count": 1
+  },
+  {
+   "date": "2026-08-17",
+   "count": 1
+  },
+  {
+   "date": "2026-08-18",
+   "count": 4
+  },
+  {
+   "date": "2026-08-19",
+   "count": 23
+  },
+  {
+   "date": "2026-08-20",
+   "count": 5
+  },
+  {
+   "date": "2026-08-21",
+   "count": 0
+  },
+  {
+   "date": "2026-08-22",
+   "count": 2
+  },
+  {
+   "date": "2026-08-23",
+   "count": 2
+  },
+  {
+   "date": "2026-08-24",
+   "count": 5
+  },
+  {
+   "date": "2026-08-25",
+   "count": 18
+  },
+  {
+   "date": "2026-08-26",
+   "count": 13
+  },
+  {
+   "date": "2026-08-27",
+   "count": 10
+  },
+  {
+   "date": "2026-08-28",
+   "count": 7
+  },
+  {
+   "date": "2026-08-29",
+   "count": 7
+  },
+  {
+   "date": "2026-08-30",
+   "count": 0
+  },
+  {
+   "date": "2026-08-31",
+   "count": 10
+  },
+  {
+   "date": "2026-09-01",
+   "count": 0
+  },
+  {
+   "date": "2026-09-02",
+   "count": 1
+  },
+  {
+   "date": "2026-09-03",
+   "count": 0
+  },
+  {
+   "date": "2026-09-04",
+   "count": 0
+  },
+  {
+   "date": "2026-09-05",
+   "count": 0
+  },
+  {
+   "date": "2026-09-06",
+   "count": 0
+  },
+  {
+   "date": "2026-09-07",
+   "count": 0
+  },
+  {
+   "date": "2026-09-08",
+   "count": 10
+  },
+  {
+   "date": "2026-09-09",
+   "count": 12
+  },
+  {
+   "date": "2026-09-10",
+   "count": 15
+  },
+  {
+   "date": "2026-09-11",
+   "count": 11
+  },
+  {
+   "date": "2026-09-12",
+   "count": 23
+  },
+  {
+   "date": "2026-09-13",
+   "count": 8
+  },
+  {
+   "date": "2026-09-14",
+   "count": 48
+  },
+  {
+   "date": "2026-09-15",
+   "count": 15
+  },
+  {
+   "date": "2026-09-16",
+   "count": 10
+  },
+  {
+   "date": "2026-09-17",
+   "count": 12
+  },
+  {
+   "date": "2026-09-18",
+   "count": 14
+  },
+  {
+   "date": "2026-09-19",
+   "count": 10
+  },
+  {
+   "date": "2026-09-20",
+   "count": 13
+  },
+  {
+   "date": "2026-09-21",
+   "count": 19
+  },
+  {
+   "date": "2026-09-22",
+   "count": 44
+  },
+  {
+   "date": "2026-09-23",
+   "count": 5
+  },
+  {
+   "date": "2026-09-24",
+   "count": 15
+  },
+  {
+   "date": "2026-09-25",
+   "count": 12
+  },
+  {
+   "date": "2026-09-26",
+   "count": 9
+  },
+  {
+   "date": "2026-09-27",
+   "count": 6
+  },
+  {
+   "date": "2026-09-28",
+   "count": 12
+  },
+  {
+   "date": "2026-09-29",
+   "count": 2
+  },
+  {
+   "date": "2026-09-30",
+   "count": 18
+  },
+  {
+   "date": "2026-10-01",
+   "count": 16
+  },
+  {
+   "date": "2026-10-02",
+   "count": 17
+  },
+  {
+   "date": "2026-10-03",
+   "count": 9
+  },
+  {
+   "date": "2026-10-04",
+   "count": 5
+  },
+  {
+   "date": "2026-10-05",
+   "count": 7
+  },
+  {
+   "date": "2026-10-06",
+   "count": 1
+  },
+  {
+   "date": "2026-10-07",
+   "count": 1
+  },
+  {
+   "date": "2026-10-08",
+   "count": 6
+  },
+  {
+   "date": "2026-10-09",
+   "count": 4
+  },
+  {
+   "date": "2026-10-10",
+   "count": 3
+  },
+  {
+   "date": "2026-10-11",
+   "count": 21
+  },
+  {
+   "date": "2026-10-12",
+   "count": 0
+  },
+  {
+   "date": "2026-10-13",
+   "count": 0
+  },
+  {
+   "date": "2026-10-14",
+   "count": 2
+  },
+  {
+   "date": "2026-10-15",
+   "count": 1
+  },
+  {
+   "date": "2026-10-16",
+   "count": 1
+  },
+  {
+   "date": "2026-10-17",
+   "count": 8
+  },
+  {
+   "date": "2026-10-18",
+   "count": 3
+  },
+  {
+   "date": "2026-10-19",
+   "count": 4
+  },
+  {
+   "date": "2026-10-20",
+   "count": 5
+  },
+  {
+   "date": "2026-10-21",
+   "count": 13
+  },
+  {
+   "date": "2026-10-22",
+   "count": 14
+  },
+  {
+   "date": "2026-10-23",
+   "count": 22
+  },
+  {
+   "date": "2026-10-24",
+   "count": 35
+  },
+  {
+   "date": "2026-10-25",
+   "count": 2
+  },
+  {
+   "date": "2026-10-26",
+   "count": 3
+  },
+  {
+   "date": "2026-10-27",
+   "count": 6
+  },
+  {
+   "date": "2026-10-28",
+   "count": 27
+  },
+  {
+   "date": "2026-10-29",
+   "count": 11
+  },
+  {
+   "date": "2026-10-30",
+   "count": 12
+  },
+  {
+   "date": "2026-10-31",
+   "count": 11
+  },
+  {
+   "date": "2026-11-01",
+   "count": 11
+  },
+  {
+   "date": "2026-11-02",
+   "count": 19
+  },
+  {
+   "date": "2026-11-03",
+   "count": 3
+  },
+  {
+   "date": "2026-11-04",
+   "count": 8
+  },
+  {
+   "date": "2026-11-05",
+   "count": 8
+  },
+  {
+   "date": "2026-11-06",
+   "count": 0
+  },
+  {
+   "date": "2026-11-07",
+   "count": 7
+  },
+  {
+   "date": "2026-11-08",
+   "count": 0
+  },
+  {
+   "date": "2026-11-09",
+   "count": 1
+  },
+  {
+   "date": "2026-11-10",
+   "count": 6
+  },
+  {
+   "date": "2026-11-11",
+   "count": 0
+  },
+  {
+   "date": "2026-11-12",
+   "count": 2
+  },
+  {
+   "date": "2026-11-13",
+   "count": 6
+  },
+  {
+   "date": "2026-11-14",
+   "count": 1
+  },
+  {
+   "date": "2026-11-15",
+   "count": 1
+  },
+  {
+   "date": "2026-11-16",
+   "count": 8
+  },
+  {
+   "date": "2026-11-17",
+   "count": 6
+  },
+  {
+   "date": "2026-11-18",
+   "count": 5
+  },
+  {
+   "date": "2026-11-19",
+   "count": 15
+  },
+  {
+   "date": "2026-11-20",
+   "count": 3
+  },
+  {
+   "date": "2026-11-21",
+   "count": 11
+  },
+  {
+   "date": "2026-11-22",
+   "count": 12
+  },
+  {
+   "date": "2026-11-23",
+   "count": 12
+  },
+  {
+   "date": "2026-11-24",
+   "count": 9
+  },
+  {
+   "date": "2026-11-25",
+   "count": 0
+  },
+  {
+   "date": "2026-11-26",
+   "count": 5
+  },
+  {
+   "date": "2026-11-27",
+   "count": 19
+  },
+  {
+   "date": "2026-11-28",
+   "count": 4
+  },
+  {
+   "date": "2026-11-29",
+   "count": 3
+  },
+  {
+   "date": "2026-11-30",
+   "count": 7
+  },
+  {
+   "date": "2026-12-01",
+   "count": 3
+  },
+  {
+   "date": "2026-12-02",
+   "count": 16
+  },
+  {
+   "date": "2026-12-03",
+   "count": 8
+  },
+  {
+   "date": "2026-12-04",
+   "count": 7
+  },
+  {
+   "date": "2026-12-05",
+   "count": 7
+  },
+  {
+   "date": "2026-12-06",
+   "count": 1
+  },
+  {
+   "date": "2026-12-07",
+   "count": 7
+  },
+  {
+   "date": "2026-12-08",
+   "count": 2
+  },
+  {
+   "date": "2026-12-09",
+   "count": 3
+  },
+  {
+   "date": "2026-12-10",
+   "count": 1
+  },
+  {
+   "date": "2026-12-11",
+   "count": 1
+  },
+  {
+   "date": "2026-12-12",
+   "count": 2
+  },
+  {
+   "date": "2026-12-13",
+   "count": 0
+  },
+  {
+   "date": "2026-12-14",
+   "count": 0
+  },
+  {
+   "date": "2026-12-15",
+   "count": 2
+  },
+  {
+   "date": "2026-12-16",
+   "count": 0
+  },
+  {
+   "date": "2026-12-17",
+   "count": 0
+  },
+  {
+   "date": "2026-12-18",
+   "count": 0
+  },
+  {
+   "date": "2026-12-19",
+   "count": 2
+  },
+  {
+   "date": "2026-12-20",
+   "count": 1
+  },
+  {
+   "date": "2026-12-21",
+   "count": 4
+  },
+  {
+   "date": "2026-12-22",
+   "count": 1
+  },
+  {
+   "date": "2026-12-23",
+   "count": 1
+  },
+  {
+   "date": "2026-12-24",
+   "count": 0
+  },
+  {
+   "date": "2026-12-25",
+   "count": 7
+  },
+  {
+   "date": "2026-12-26",
+   "count": 27
+  }
+ ],
+ "mergedTotal": 113,
+ "merged": [
+  {
+   "repo": "kubescape/regolibrary",
+   "number": 1164,
+   "title": "feat(rules): add C-0323 kagent-model-credential-source",
+   "url": "https://github.com/kubescape/regolibrary/pull/1164",
+   "mergedAt": "2026-12-26T13:07:54Z"
+  },
+  {
+   "repo": "harshitnub077/Hirivo",
+   "number": 1,
+   "title": "v4.1.0: internships and jobs search, hiring-people outreach, Connections and a new side panel",
+   "url": "https://github.com/harshitnub077/Hirivo/pull/1",
+   "mergedAt": "2026-12-26T12:22:47Z"
+  },
+  {
+   "repo": "harshitnub077/Recto",
+   "number": 1,
+   "title": "Treat a missing recency signal as unknown, not as maximally stale",
+   "url": "https://github.com/harshitnub077/Recto/pull/1",
+   "mergedAt": "2026-12-26T12:22:18Z"
+  },
+  {
+   "repo": "kubescape/regolibrary",
+   "number": 1132,
+   "title": "feat(rules): add C-0326 kagent-plaintext-upstream-endpoint",
+   "url": "https://github.com/kubescape/regolibrary/pull/1132",
+   "mergedAt": "2026-12-25T16:10:49Z"
+  },
+  {
+   "repo": "harshitnub077/Cognify",
+   "number": 3,
+   "title": "Evaluate the retrieval the API actually uses, and fix a chunking bug",
+   "url": "https://github.com/harshitnub077/Cognify/pull/3",
+   "mergedAt": "2026-12-25T05:42:30Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 123462,
+   "title": "posix: features: fix _XOPEN_STREAMS definition and conformance value",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123462",
+   "mergedAt": "2026-12-19T02:04:42Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 122554,
+   "title": "posix: timer: allow NULL evp, fix timer_getoverrun and validate parameters",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/122554",
+   "mergedAt": "2026-12-19T02:04:36Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 121805,
+   "title": "posix: semaphore: gate va_arg in sem_open and validate parameters",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/121805",
+   "mergedAt": "2026-12-19T02:04:30Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 117759,
+   "title": "posix: barrier: fix reuse race, return code and validate parameters",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/117759",
+   "mergedAt": "2026-12-19T02:04:19Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 117413,
+   "title": "posix: mqueue: fix mq_open concurrency race and errno conformance",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/117413",
+   "mergedAt": "2026-12-19T02:04:14Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 117134,
+   "title": "posix: run cleanup handlers on thread exit",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/117134",
+   "mergedAt": "2026-12-19T02:04:08Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 115085,
+   "title": "posix: isolate non-portable pthread APIs under CONFIG_POSIX_NON_PORTABLE",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/115085",
+   "mergedAt": "2026-12-19T02:04:02Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 123794,
+   "title": "posix: clock_selection: fix return codes and errno compliance",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123794",
+   "mergedAt": "2026-12-11T18:17:57Z"
+  },
+  {
+   "repo": "kubescape/regolibrary",
+   "number": 1081,
+   "title": "fix(scripts): keep the agreed Kagent exclusion when regenerating AllControls",
+   "url": "https://github.com/kubescape/regolibrary/pull/1081",
+   "mergedAt": "2026-12-11T14:31:00Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 119906,
+   "title": "posix: rwlock: fix static initializer and lazy initialization race",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/119906",
+   "mergedAt": "2026-12-10T08:14:44Z"
+  },
+  {
+   "repo": "Apicurio/apicurio-registry",
+   "number": 10413,
+   "title": "fix(storage): don't repeat the sort column in artifact search ORDER BY",
+   "url": "https://github.com/Apicurio/apicurio-registry/pull/10413",
+   "mergedAt": "2026-12-09T08:39:22Z"
+  },
+  {
+   "repo": "kubescape/helm-charts",
+   "number": 1084,
+   "title": "fix(rbac): let the scanner read Kagent Harnesses and SandboxTemplates under agentRuntimePosture",
+   "url": "https://github.com/kubescape/helm-charts/pull/1084",
+   "mergedAt": "2026-12-08T09:36:17Z"
+  },
+  {
+   "repo": "kubescape/helm-charts",
+   "number": 1073,
+   "title": "fix(rbac): let the scanner read Kagent RemoteMCPServers for C-0327 under agentRuntimePosture",
+   "url": "https://github.com/kubescape/helm-charts/pull/1073",
+   "mergedAt": "2026-12-07T08:24:24Z"
+  },
+  {
+   "repo": "kubescape/designs-and-proposals",
+   "number": 50,
+   "title": "proposal(kagent): correct the pod-security non-goal for Kagent v1.0.x",
+   "url": "https://github.com/kubescape/designs-and-proposals/pull/50",
+   "mergedAt": "2026-12-07T08:21:54Z"
+  },
+  {
+   "repo": "kubescape/regolibrary",
+   "number": 1033,
+   "title": "docs(agent-runtime-hardening): add C-0327 to the control and mapping tables",
+   "url": "https://github.com/kubescape/regolibrary/pull/1033",
+   "mergedAt": "2026-12-05T13:47:47Z"
+  },
+  {
+   "repo": "kubescape/regolibrary",
+   "number": 1014,
+   "title": "feat(rules): add C-0327 kagent-mcp-server-unauthenticated",
+   "url": "https://github.com/kubescape/regolibrary/pull/1014",
+   "mergedAt": "2026-12-03T08:43:13Z"
+  },
+  {
+   "repo": "kubescape/regolibrary",
+   "number": 1015,
+   "title": "fix(rules): match Substrate WorkerPool at ate.dev/v1 in C-0312, C-0313 and C-0317",
+   "url": "https://github.com/kubescape/regolibrary/pull/1015",
+   "mergedAt": "2026-12-03T08:42:55Z"
+  },
+  {
+   "repo": "kubescape/cel-admission-library",
+   "number": 217,
+   "title": "fix(C-0312, C-0313): match Substrate WorkerPool at ate.dev/v1",
+   "url": "https://github.com/kubescape/cel-admission-library/pull/217",
+   "mergedAt": "2026-12-03T07:51:48Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 124448,
+   "title": "posix: system_database: set *result to NULL on error",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/124448",
+   "mergedAt": "2026-12-03T03:27:07Z"
+  },
+  {
+   "repo": "kubescape/designs-and-proposals",
+   "number": 46,
+   "title": "proposal(kagent): fix C-0325 remediation, case-insensitive C-0326, stock install notes",
+   "url": "https://github.com/kubescape/designs-and-proposals/pull/46",
+   "mergedAt": "2026-12-02T15:30:48Z"
+  },
+  {
+   "repo": "kubescape/regolibrary",
+   "number": 1006,
+   "title": "fix(testrunner): only pass a rule the fixtures its match selects; fix C-0181 match",
+   "url": "https://github.com/kubescape/regolibrary/pull/1006",
+   "mergedAt": "2026-12-01T12:04:59Z"
+  },
+  {
+   "repo": "kubescape/designs-and-proposals",
+   "number": 43,
+   "title": "proposal(kagent): align rule descriptions, fixtures and E2E with v1.0.x matrix",
+   "url": "https://github.com/kubescape/designs-and-proposals/pull/43",
+   "mergedAt": "2026-11-28T13:49:17Z"
+  },
+  {
+   "repo": "kubescape/regolibrary",
+   "number": 988,
+   "title": "fix(rules): read repeated --anonymous-auth and --profiling flags the way pflag does",
+   "url": "https://github.com/kubescape/regolibrary/pull/988",
+   "mergedAt": "2026-11-28T13:43:50Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 121708,
+   "title": "posix: cond: serialize lazy initialization of static condvars",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/121708",
+   "mergedAt": "2026-11-24T18:54:14Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 5636,
+   "title": "fix(printer): resolve Kustomize and Helm evidence lines for container fields",
+   "url": "https://github.com/kubescape/kubescape/pull/5636",
+   "mergedAt": "2026-11-24T13:25:28Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 5634,
+   "title": "fix(kustomize): keep origins only if the graph did not change during the build",
+   "url": "https://github.com/kubescape/kubescape/pull/5634",
+   "mergedAt": "2026-11-24T13:23:32Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 5573,
+   "title": "fix(kustomize): attribute a resource only to the file Kustomize read",
+   "url": "https://github.com/kubescape/kubescape/pull/5573",
+   "mergedAt": "2026-11-24T09:08:56Z"
+  },
+  {
+   "repo": "kubescape/regolibrary",
+   "number": 958,
+   "title": "fix(rules): point evidence at a field that exists when the checked one is omitted",
+   "url": "https://github.com/kubescape/regolibrary/pull/958",
+   "mergedAt": "2026-11-23T10:55:57Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 5436,
+   "title": "fix(cautils): attribute Kustomize resources to their file when TMPDIR is a symlink",
+   "url": "https://github.com/kubescape/kubescape/pull/5436",
+   "mergedAt": "2026-11-22T21:08:48Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 5392,
+   "title": "fix(resourcehandler): scan repositories reached through a symlink",
+   "url": "https://github.com/kubescape/kubescape/pull/5392",
+   "mergedAt": "2026-11-22T20:33:12Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 5460,
+   "title": "test(watch): drain the backend in tests that drive the watcher by hand",
+   "url": "https://github.com/kubescape/kubescape/pull/5460",
+   "mergedAt": "2026-11-22T20:32:42Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 5361,
+   "title": "test(scan): clear the parsed kubeconfig around the cluster SARIF test",
+   "url": "https://github.com/kubescape/kubescape/pull/5361",
+   "mergedAt": "2026-11-21T14:15:22Z"
+  },
+  {
+   "repo": "kubescape/designs-and-proposals",
+   "number": 38,
+   "title": "proposal(kagent): re-derive the served-version matrix for Kagent v1.0.x",
+   "url": "https://github.com/kubescape/designs-and-proposals/pull/38",
+   "mergedAt": "2026-11-20T06:45:16Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 5269,
+   "title": "fix(results): allow SARIF output for live cluster scans",
+   "url": "https://github.com/kubescape/kubescape/pull/5269",
+   "mergedAt": "2026-11-20T06:44:35Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 5238,
+   "title": "docs(gitlab-ci): don't suggest SARIF for cluster scans",
+   "url": "https://github.com/kubescape/kubescape/pull/5238",
+   "mergedAt": "2026-11-19T13:29:06Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 5024,
+   "title": "chore(k8scveindex): refresh embedded Kubernetes CVE feed",
+   "url": "https://github.com/kubescape/kubescape/pull/5024",
+   "mergedAt": "2026-11-16T18:03:10Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4992,
+   "title": "ci(workflows): guard OSPS baseline publishing against repository forks",
+   "url": "https://github.com/kubescape/kubescape/pull/4992",
+   "mergedAt": "2026-11-16T10:35:20Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4993,
+   "title": "fix(csv): consolidate formula-injection safety and verify spreadsheet round-trip",
+   "url": "https://github.com/kubescape/kubescape/pull/4993",
+   "mergedAt": "2026-11-16T10:18:04Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4908,
+   "title": "ci: run Windows-tagged core tests in CI",
+   "url": "https://github.com/kubescape/kubescape/pull/4908",
+   "mergedAt": "2026-11-15T13:55:22Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4864,
+   "title": "refactor: share max file size parsing with locationresolver",
+   "url": "https://github.com/kubescape/kubescape/pull/4864",
+   "mergedAt": "2026-11-13T13:25:38Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4850,
+   "title": "test(locationresolver): cover FIFO with a live writer",
+   "url": "https://github.com/kubescape/kubescape/pull/4850",
+   "mergedAt": "2026-11-13T07:53:15Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4849,
+   "title": "refactor(cautils): expose GetMaxFileSize and share size limit parsing with fixhandler",
+   "url": "https://github.com/kubescape/kubescape/pull/4849",
+   "mergedAt": "2026-11-13T07:40:15Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4726,
+   "title": "fix(vapreconcile): replace Cluster prefix fallback with catalogs of cluster- and namespace-scoped kinds",
+   "url": "https://github.com/kubescape/kubescape/pull/4726",
+   "mergedAt": "2026-11-10T15:28:17Z"
+  },
+  {
+   "repo": "fossology/fossology",
+   "number": 3908,
+   "title": "fix(api): enforce write permission on main license mutation endpoints",
+   "url": "https://github.com/fossology/fossology/pull/3908",
+   "mergedAt": "2026-11-10T07:39:01Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 117410,
+   "title": "tests: arch: arm_thread_swap: increase stack for no_optimizations",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/117410",
+   "mergedAt": "2026-11-09T16:53:23Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4642,
+   "title": "fix(vapreconcile): do not over-credit binding coverage for namespaced resources lacking metadata.namespace",
+   "url": "https://github.com/kubescape/kubescape/pull/4642",
+   "mergedAt": "2026-11-09T07:56:45Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4584,
+   "title": "fix(scan): prepare local inputs and validate stdin for root and security view scans",
+   "url": "https://github.com/kubescape/kubescape/pull/4584",
+   "mergedAt": "2026-11-05T14:57:31Z"
+  },
+  {
+   "repo": "fossology/fossology",
+   "number": 3884,
+   "title": "fix(api): enforce write permission on copyright mutation endpoints",
+   "url": "https://github.com/fossology/fossology/pull/3884",
+   "mergedAt": "2026-11-05T05:55:15Z"
+  },
+  {
+   "repo": "kubescape/helm-charts",
+   "number": 998,
+   "title": "fix(networkpolicy): handle unset proxy IP/port and derive proxy port for egress",
+   "url": "https://github.com/kubescape/helm-charts/pull/998",
+   "mergedAt": "2026-11-04T13:12:58Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4561,
+   "title": "fix(operator): reject unexpected arguments in operator scan commands",
+   "url": "https://github.com/kubescape/kubescape/pull/4561",
+   "mergedAt": "2026-11-04T06:48:45Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4529,
+   "title": "fix(list): honor command output writer and reject unexpected arguments",
+   "url": "https://github.com/kubescape/kubescape/pull/4529",
+   "mergedAt": "2026-11-02T17:45:29Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 122966,
+   "title": "logging: log_output: fix timestamp format specifiers on 64-bit targets",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/122966",
+   "mergedAt": "2026-10-29T02:45:19Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4327,
+   "title": "fix(cel): use namespaceselector for binding scope matching (#4326)",
+   "url": "https://github.com/kubescape/kubescape/pull/4327",
+   "mergedAt": "2026-10-25T14:07:28Z"
+  },
+  {
+   "repo": "kubescape/helm-charts",
+   "number": 968,
+   "title": "feat(kubevuln): support Azure Workload Identity for ambient ACR auth",
+   "url": "https://github.com/kubescape/helm-charts/pull/968",
+   "mergedAt": "2026-10-23T10:52:13Z"
+  },
+  {
+   "repo": "harshitnub077/NotForgotten",
+   "number": 3,
+   "title": "Free hosting: Hugging Face Space + Neon, redeploy on every push",
+   "url": "https://github.com/harshitnub077/NotForgotten/pull/3",
+   "mergedAt": "2026-10-23T07:13:31Z"
+  },
+  {
+   "repo": "harshitnub077/NotForgotten",
+   "number": 2,
+   "title": "Accounts and cloud sync: sign-up/login, private libraries, Postgres",
+   "url": "https://github.com/harshitnub077/NotForgotten/pull/2",
+   "mergedAt": "2026-10-23T07:03:05Z"
+  },
+  {
+   "repo": "harshitnub077/NotForgotten",
+   "number": 1,
+   "title": "NotForgotten v2: FSRS-6 memory engine, concept graph, typed recall, exam planner and new UI",
+   "url": "https://github.com/harshitnub077/NotForgotten/pull/1",
+   "mergedAt": "2026-10-22T09:46:29Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4279,
+   "title": "fix(cel): apply a scoped binding's paramRef to the objects it binds (#4278)",
+   "url": "https://github.com/kubescape/kubescape/pull/4279",
+   "mergedAt": "2026-10-21T14:41:50Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4233,
+   "title": "fix(printer): preserve symlink parent paths in GetWriter and GetWriterNoStdoutFallback",
+   "url": "https://github.com/kubescape/kubescape/pull/4233",
+   "mergedAt": "2026-10-20T10:55:27Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4243,
+   "title": "fix(diff): neutralize spreadsheet formula injection in summary CSV output",
+   "url": "https://github.com/kubescape/kubescape/pull/4243",
+   "mergedAt": "2026-10-20T10:26:15Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 120152,
+   "title": "posix: key: unlink thread key_list on pthread_key_delete",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/120152",
+   "mergedAt": "2026-10-19T08:16:26Z"
+  },
+  {
+   "repo": "kubescape/kubevuln",
+   "number": 1163,
+   "title": "feat(registryauth): add Azure Container Registry (ACR) ambient auth provider",
+   "url": "https://github.com/kubescape/kubevuln/pull/1163",
+   "mergedAt": "2026-10-08T07:43:10Z"
+  },
+  {
+   "repo": "kubescape/helm-charts",
+   "number": 956,
+   "title": "fix(node-agent): add allowPrivilegeEscalation: false and runAsGroup to sbom-scanner sidecar",
+   "url": "https://github.com/kubescape/helm-charts/pull/956",
+   "mergedAt": "2026-10-05T07:42:43Z"
+  },
+  {
+   "repo": "kubescape/kubevuln",
+   "number": 1148,
+   "title": "fix(registryauth): exchange IdentityToken via OAuth instead of dropping it",
+   "url": "https://github.com/kubescape/kubevuln/pull/1148",
+   "mergedAt": "2026-10-05T07:42:24Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4015,
+   "title": "feat(printer): include skipped and unevaluated controls in junit report (#4014)",
+   "url": "https://github.com/kubescape/kubescape/pull/4015",
+   "mergedAt": "2026-10-05T07:33:26Z"
+  },
+  {
+   "repo": "kubescape/kubevuln",
+   "number": 1125,
+   "title": "fix(safefetch): block RFC 6890 IETF protocol assignments and RFC 9637 documentation ranges in checkIPAllowed",
+   "url": "https://github.com/kubescape/kubevuln/pull/1125",
+   "mergedAt": "2026-10-05T05:28:51Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 3990,
+   "title": "fix(policyreport): surface cluster-wide skipped controls and diagnostics in ClusterPolicyReport",
+   "url": "https://github.com/kubescape/kubescape/pull/3990",
+   "mergedAt": "2026-10-05T05:28:24Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 120414,
+   "title": "posix: spinlock: fix trylock errno and invalidate handle on destroy",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/120414",
+   "mergedAt": "2026-10-02T22:48:34Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 117645,
+   "title": "drivers: i2s: esp32: fix full-duplex error handling and PREPARE recovery",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/117645",
+   "mergedAt": "2026-10-02T22:40:34Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 117418,
+   "title": "posix: shm: fix fd leak on error paths and protect shm_list with mutex",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/117418",
+   "mergedAt": "2026-10-02T22:38:42Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4013,
+   "title": "fix(prometheus): emit kubescape_resource_count_controls_passed metric",
+   "url": "https://github.com/kubescape/kubescape/pull/4013",
+   "mergedAt": "2026-10-02T14:57:29Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4018,
+   "title": "fix(prometheus): omit complianceScore metric when score is unset (#4017)",
+   "url": "https://github.com/kubescape/kubescape/pull/4018",
+   "mergedAt": "2026-10-02T14:51:25Z"
+  },
+  {
+   "repo": "kubescape/helm-charts",
+   "number": 948,
+   "title": "fix(operator): run admission certgen init containers with a read-only root filesystem",
+   "url": "https://github.com/kubescape/helm-charts/pull/948",
+   "mergedAt": "2026-10-02T06:41:33Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 4004,
+   "title": "feat(printer): surface attack-path priority score and severity in SARIF result properties",
+   "url": "https://github.com/kubescape/kubescape/pull/4004",
+   "mergedAt": "2026-10-01T06:45:30Z"
+  },
+  {
+   "repo": "kubescape/kubevuln",
+   "number": 1112,
+   "title": "fix(repositories): support multiple applied rules in isOwnIgnoreRule",
+   "url": "https://github.com/kubescape/kubevuln/pull/1112",
+   "mergedAt": "2026-10-01T06:22:06Z"
+  },
+  {
+   "repo": "kubescape/helm-charts",
+   "number": 943,
+   "title": "fix(grype-offline-db): run container with a read-only root filesystem",
+   "url": "https://github.com/kubescape/helm-charts/pull/943",
+   "mergedAt": "2026-10-01T06:14:04Z"
+  },
+  {
+   "repo": "Apicurio/apicurio-registry",
+   "number": 9712,
+   "title": "feat(limits): improve registry limit enforcement error messages with contextual data",
+   "url": "https://github.com/Apicurio/apicurio-registry/pull/9712",
+   "mergedAt": "2026-09-30T13:37:31Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 3959,
+   "title": "feat(pdf): report scan coverage and skipped-control diagnostics (#3958)",
+   "url": "https://github.com/kubescape/kubescape/pull/3959",
+   "mergedAt": "2026-09-30T06:20:23Z"
+  },
+  {
+   "repo": "kubescape/kubevuln",
+   "number": 1110,
+   "title": "fix(registryauth): do not retry MANIFEST_UNKNOWN when imageTag is empty or matches imageID",
+   "url": "https://github.com/kubescape/kubevuln/pull/1110",
+   "mergedAt": "2026-09-30T06:12:20Z"
+  },
+  {
+   "repo": "kubescape/kubevuln",
+   "number": 1107,
+   "title": "fix(tools): support zero delay and elapsed HTTP-dates in ParseRetryAfter (#1106)",
+   "url": "https://github.com/kubescape/kubevuln/pull/1107",
+   "mergedAt": "2026-09-29T05:49:54Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 3946,
+   "title": "fix(sarif): aggregate container image vulnerability runs in combined scans (#3945)",
+   "url": "https://github.com/kubescape/kubescape/pull/3946",
+   "mergedAt": "2026-09-29T05:48:37Z"
+  },
+  {
+   "repo": "kubescape/kubevuln",
+   "number": 1105,
+   "title": "fix(safefetch): block RFC 5180 benchmark, RFC 6666 discard, and documentation ranges in checkIPAllowed (#1104)",
+   "url": "https://github.com/kubescape/kubevuln/pull/1105",
+   "mergedAt": "2026-09-28T15:34:42Z"
+  },
+  {
+   "repo": "intelowlproject/IntelOwl",
+   "number": 3969,
+   "title": "Fix archive extension regex matching in FileJobSerializer. Closes #3968",
+   "url": "https://github.com/intelowlproject/IntelOwl/pull/3969",
+   "mergedAt": "2026-09-28T09:36:02Z"
+  },
+  {
+   "repo": "intelowlproject/IntelOwl",
+   "number": 3971,
+   "title": "fix(data_model): correct JSONField and SetField handling in BaseDataModel.merge. Closes #3970",
+   "url": "https://github.com/intelowlproject/IntelOwl/pull/3971",
+   "mergedAt": "2026-09-28T09:34:09Z"
+  },
+  {
+   "repo": "fossology/fossology",
+   "number": 3797,
+   "title": "fix(api): pass authenticated user id to folder access checks",
+   "url": "https://github.com/fossology/fossology/pull/3797",
+   "mergedAt": "2026-09-28T08:06:49Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 3935,
+   "title": "fix(printer): include skipped and unevaluated controls in CSV report output (#3934)",
+   "url": "https://github.com/kubescape/kubescape/pull/3935",
+   "mergedAt": "2026-09-28T05:29:52Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 3942,
+   "title": "fix(prometheus): emit container image vulnerability metrics in combined scans (#3941)",
+   "url": "https://github.com/kubescape/kubescape/pull/3942",
+   "mergedAt": "2026-09-28T05:29:35Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 3933,
+   "title": "fix(junit): aggregate and serialize skipped count in root testsuites element (#3932)",
+   "url": "https://github.com/kubescape/kubescape/pull/3933",
+   "mergedAt": "2026-09-28T05:25:00Z"
+  },
+  {
+   "repo": "kubescape/kubevuln",
+   "number": 1091,
+   "title": "fix(adapters): return error when ContainerProfile is not found in GetContainerRelevancyScans",
+   "url": "https://github.com/kubescape/kubevuln/pull/1091",
+   "mergedAt": "2026-09-25T12:03:35Z"
+  },
+  {
+   "repo": "kubescape/kubevuln",
+   "number": 1093,
+   "title": "fix(safefetch): block RFC 1112 reserved and RFC 2544 benchmark ranges in checkIPAllowed (#1092)",
+   "url": "https://github.com/kubescape/kubevuln/pull/1093",
+   "mergedAt": "2026-09-25T11:57:39Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 3928,
+   "title": "fix: populate framework resource counters and root metadata in ReportV2ToV1 (#3927)",
+   "url": "https://github.com/kubescape/kubescape/pull/3928",
+   "mergedAt": "2026-09-25T06:01:17Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 117078,
+   "title": "bluetooth: audio: fix null pointer dereferences in media proxy callbacks",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/117078",
+   "mergedAt": "2026-09-24T07:54:32Z"
+  },
+  {
+   "repo": "kubescape/kubescape",
+   "number": 3922,
+   "title": "fix(diff): extract failedPath evidence in granular comparison (#3921)",
+   "url": "https://github.com/kubescape/kubescape/pull/3922",
+   "mergedAt": "2026-09-24T05:14:54Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 115264,
+   "title": "logging: fix -Wpointer-sign warnings",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/115264",
+   "mergedAt": "2026-09-23T17:18:37Z"
+  },
+  {
+   "repo": "Project-HAMi/website",
+   "number": 744,
+   "title": "feat(docs): add interactive kubernetes manifest generator for heterogeneous devices",
+   "url": "https://github.com/Project-HAMi/website/pull/744",
+   "mergedAt": "2026-09-23T12:58:42Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 116926,
+   "title": "logging: log_output: fix NULL pointer dereference in syslog formatting for ISR logs",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/116926",
+   "mergedAt": "2026-09-22T15:55:16Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 116917,
+   "title": "logging: output: prevent divide-by-zero in log_output_timestamp_to_us",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/116917",
+   "mergedAt": "2026-08-31T10:59:41Z"
+  },
+  {
+   "repo": "fossology/fossology",
+   "number": 3789,
+   "title": "fix(api): add spdx2csv and spdx3tv report formats and refactor dispatch",
+   "url": "https://github.com/fossology/fossology/pull/3789",
+   "mergedAt": "2026-08-31T08:14:34Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 115414,
+   "title": "tests: posix: add min_ram for dynamic_stack test",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/115414",
+   "mergedAt": "2026-08-20T08:50:37Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 115178,
+   "title": "tests: kernel: fix -Wpointer-sign warnings",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/115178",
+   "mergedAt": "2026-08-13T17:15:12Z"
+  },
+  {
+   "repo": "Apicurio/apicurio-registry",
+   "number": 9401,
+   "title": "fix(ui): clean up remaining stale PatternFly 5 (pf-v5) CSS classes and variables in ui-app",
+   "url": "https://github.com/Apicurio/apicurio-registry/pull/9401",
+   "mergedAt": "2026-08-12T10:46:05Z"
+  },
+  {
+   "repo": "zephyrproject-rtos/zephyr",
+   "number": 115228,
+   "title": "bluetooth: mesh: fix -Wpointer-sign warnings",
+   "url": "https://github.com/zephyrproject-rtos/zephyr/pull/115228",
+   "mergedAt": "2026-08-08T19:21:28Z"
+  },
+  {
+   "repo": "harshitnub077/WasmEdge",
+   "number": 1,
+   "title": "feat: prototype implementation of wide arithmetic opcodes",
+   "url": "https://github.com/harshitnub077/WasmEdge/pull/1",
+   "mergedAt": "2026-07-31T12:49:19Z"
+  },
+  {
+   "repo": "harshitnub077/Cognify",
+   "number": 2,
+   "title": "Main",
+   "url": "https://github.com/harshitnub077/Cognify/pull/2",
+   "mergedAt": "2026-06-02T06:07:26Z"
+  },
+  {
+   "repo": "harshitnub077/Cognify",
+   "number": 1,
+   "title": "Main4",
+   "url": "https://github.com/harshitnub077/Cognify/pull/1",
+   "mergedAt": "2026-05-17T12:58:40Z"
+  },
+  {
+   "repo": "firstcontributions/first-contributions",
+   "number": 116560,
+   "title": "Add harshitnub077 to Contributors list",
+   "url": "https://github.com/firstcontributions/first-contributions/pull/116560",
+   "mergedAt": "2026-05-04T19:53:27Z"
+  },
+  {
+   "repo": "Omc12/sdse",
+   "number": 1,
+   "title": "fix: Resolve critical backend and frontend issues for production read…",
+   "url": "https://github.com/Omc12/sdse/pull/1",
+   "mergedAt": "2026-04-28T09:55:07Z"
+  },
+  {
+   "repo": "Aggarwalmansi/SectionD_Group17_electricityPerformanceMonitoring",
+   "number": 1,
+   "title": "Add dashboard performance analysis charts",
+   "url": "https://github.com/Aggarwalmansi/SectionD_Group17_electricityPerformanceMonitoring/pull/1",
+   "mergedAt": "2026-02-19T05:18:15Z"
+  }
+ ]
+}

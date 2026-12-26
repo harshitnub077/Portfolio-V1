@@ -1,29 +1,24 @@
-# Harshit Kudhial — Portfolio V1
+# Harshit Kudhial, portfolio
 
-Personal portfolio website built with **Next.js 15 (App Router)**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**.
-
-## 🚀 Overview
-
-- **Profile & Bio**: AI/ML Engineer specializing in Agentic RAG architectures, LLM systems, and high-performance kernel & cloud security.
-- **Open Source Showcase**: 30+ merged contributions across Linux Foundation Zephyr RTOS and CNCF Kubescape.
-- **Featured Projects**: Agentic AI applications including Cognify, NotForgotten, and BidForge.
-- **Experience Timeline**: FlyRank AI, Product Manager Accelerator, Linux Foundation, CNCF, and Newton School of Technology.
-- **Live GitHub Activity**: Real-time GitHub contribution graph integration and metrics.
-- **Command Palette**: Interactive quick menu (`⌘K`).
-
-## 🛠️ Tech Stack
-
-- **Framework**: Next.js 15 (App Router)
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS
-- **Animations**: Framer Motion
-- **Icons**: Lucide React & React Icons (Simple Icons)
-
-## 💻 Getting Started
+Personal site at [portfolio-ftw.vercel.app](https://portfolio-ftw.vercel.app). Next.js 15 (App Router), TypeScript, plain CSS.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the site locally.
+## Where things live
+
+| To change | Edit |
+|---|---|
+| Any text, project, job, award or link | `src/content/site.ts` |
+| Colours, type and layout | `src/app/globals.css` (tokens at the top) |
+| Small project drawings | `src/components/pictures.tsx` |
+| Résumé | `public/Harshit-Kudhial-Resume.pdf` |
+| Hero artwork | `public/art/` (`*-front.webp` is the cutout that sits in front of the name) |
+
+## GitHub numbers
+
+The page reads contributions and merged pull requests from GitHub and refreshes them hourly. If GitHub can't be reached it
+falls back to `src/content/github.json`, which a daily workflow updates. Refresh it by hand with `node scripts/sync-github.mjs`.
+Setting `GITHUB_TOKEN` is optional and only raises the rate limit.
