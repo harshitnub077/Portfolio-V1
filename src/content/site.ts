@@ -138,13 +138,13 @@ export const experience = [
     org: "Zephyr RTOS",
     role: "Linux Foundation · OSS",
     when: "Jul 2026 — Now",
-    line: "22 merged PRs — POSIX & kernel concurrency, ESP32 I2S lockups, Bluetooth hard-faults.",
+    line: "20 merged PRs — POSIX & kernel concurrency, ESP32 I2S lockups, Bluetooth hard-faults.",
   },
   {
     org: "Kubescape",
     role: "CNCF · OSS",
     when: "Sep 2026 — Now",
-    line: "65 merged PRs — SSRF hardening across 6 RFCs, registry OAuth, SARIF/JUnit/PDF reports.",
+    line: "66 merged PRs — SSRF hardening across 6 RFCs, registry OAuth, SARIF/JUnit/PDF reports.",
   },
 ];
 

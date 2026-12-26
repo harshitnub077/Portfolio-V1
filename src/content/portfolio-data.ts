@@ -266,7 +266,7 @@ export const skillsData = [
 ];
 
 export const fallbackGithubContributions = {
-  "totalContributions": 2018,
+  "totalContributions": 2028,
   "months": [
     {
       "name": "Jan"
@@ -1978,7 +1978,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-12-21",
-          "contributionCount": 1
+          "contributionCount": 4
         },
         {
           "date": "2026-12-22",
@@ -1986,7 +1986,7 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-12-23",
-          "contributionCount": 0
+          "contributionCount": 1
         },
         {
           "date": "2026-12-24",
@@ -1994,7 +1994,11 @@ export const fallbackGithubContributions = {
         },
         {
           "date": "2026-12-25",
-          "contributionCount": 1
+          "contributionCount": 7
+        },
+        {
+          "date": "2026-12-26",
+          "contributionCount": 0
         }
       ]
     }
@@ -2003,6 +2007,30 @@ export const fallbackGithubContributions = {
 
 export const fallbackGithubPRs = {
   "merged": [
+    {
+      "id": "PR_kwDOQvdms88AAAABaCVrKQ",
+      "title": "Evaluate the retrieval the API actually uses, and fix a chunking bug",
+      "url": "https://github.com/harshitnub077/Cognify/pull/3",
+      "repository": {
+        "nameWithOwner": "harshitnub077/Cognify"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-12-25T05:39:47Z",
+      "mergedAt": "2026-12-25T05:42:30Z",
+      "closedAt": "2026-12-25T05:42:30Z"
+    },
+    {
+      "id": "PR_kwDOF_U7vs8AAAABYlhJGw",
+      "title": "feat(rules): add C-0326 kagent-plaintext-upstream-endpoint",
+      "url": "https://github.com/kubescape/regolibrary/pull/1132",
+      "repository": {
+        "nameWithOwner": "kubescape/regolibrary"
+      },
+      "state": "MERGED",
+      "createdAt": "2026-12-21T04:09:15Z",
+      "mergedAt": "2026-12-25T16:10:49Z",
+      "closedAt": "2026-12-25T16:10:49Z"
+    },
     {
       "id": "PR_kwDOF_U7vs8AAAABV1beMA",
       "title": "fix(scripts): keep the agreed Kagent exclusion when regenerating AllControls",
@@ -3178,42 +3206,18 @@ export const fallbackGithubPRs = {
       "createdAt": "2026-08-05T09:51:51Z",
       "mergedAt": "2026-08-20T08:50:37Z",
       "closedAt": "2026-08-20T08:50:37Z"
-    },
-    {
-      "id": "PR_kwDOA5AKIc76XqSW",
-      "title": "logging: fix -Wpointer-sign warnings",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/115264",
-      "repository": {
-        "nameWithOwner": "zephyrproject-rtos/zephyr"
-      },
-      "state": "MERGED",
-      "createdAt": "2026-08-04T05:42:21Z",
-      "mergedAt": "2026-09-23T17:18:37Z",
-      "closedAt": "2026-09-23T17:18:37Z"
-    },
-    {
-      "id": "PR_kwDOA5AKIc76DeM1",
-      "title": "bluetooth: mesh: fix -Wpointer-sign warnings",
-      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/115228",
-      "repository": {
-        "nameWithOwner": "zephyrproject-rtos/zephyr"
-      },
-      "state": "MERGED",
-      "createdAt": "2026-08-03T14:26:23Z",
-      "mergedAt": "2026-08-08T19:21:28Z",
-      "closedAt": "2026-08-08T19:21:28Z"
     }
   ],
   "open": [
     {
-      "id": "PR_kwDOF_U7vs8AAAABYlhJGw",
-      "title": "feat(rules): add C-0326 kagent-plaintext-upstream-endpoint",
-      "url": "https://github.com/kubescape/regolibrary/pull/1132",
+      "id": "PR_kwDOA5AKIc8AAAABaGJsOQ",
+      "title": "fs: handle a full volume in FAT, settings and the log backend",
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130871",
       "repository": {
-        "nameWithOwner": "kubescape/regolibrary"
+        "nameWithOwner": "zephyrproject-rtos/zephyr"
       },
       "state": "OPEN",
-      "createdAt": "2026-12-21T04:09:15Z",
+      "createdAt": "2026-12-25T10:45:31Z",
       "mergedAt": null,
       "closedAt": null
     },
