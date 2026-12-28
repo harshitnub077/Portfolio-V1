@@ -1,6 +1,6 @@
 {
- "syncedAt": "2026-12-27T03:18:08.250Z",
- "total": 2026,
+ "syncedAt": "2026-12-28T03:48:41.561Z",
+ "total": 2037,
  "days": [
   {
    "date": "2025-12-28",
@@ -1452,19 +1452,44 @@
   },
   {
    "date": "2026-12-25",
-   "count": 7
+   "count": 8
   },
   {
    "date": "2026-12-26",
-   "count": 30
+   "count": 31
   },
   {
    "date": "2026-12-27",
-   "count": 0
+   "count": 5
+  },
+  {
+   "date": "2026-12-28",
+   "count": 4
   }
  ],
- "mergedTotal": 113,
+ "mergedTotal": 116,
  "merged": [
+  {
+   "repo": "kubescape/regolibrary",
+   "number": 1172,
+   "title": "fix(C-0327): accept RemoteMCPServer tokenExchange as authentication",
+   "url": "https://github.com/kubescape/regolibrary/pull/1172",
+   "mergedAt": "2026-12-27T22:10:20Z"
+  },
+  {
+   "repo": "kubescape/cel-admission-library",
+   "number": 260,
+   "title": "fix(C-0327): accept RemoteMCPServer tokenExchange as authentication",
+   "url": "https://github.com/kubescape/cel-admission-library/pull/260",
+   "mergedAt": "2026-12-27T21:56:20Z"
+  },
+  {
+   "repo": "harshitnub077/Hirivo",
+   "number": 2,
+   "title": "Redesign: Inter, clearer sections, match dial and Undo",
+   "url": "https://github.com/harshitnub077/Hirivo/pull/2",
+   "mergedAt": "2026-12-27T03:45:03Z"
+  },
   {
    "repo": "kubescape/regolibrary",
    "number": 1164,
