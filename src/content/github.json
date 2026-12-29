@@ -1,6 +1,6 @@
 {
- "syncedAt": "2026-12-28T03:48:41.561Z",
- "total": 2037,
+ "syncedAt": "2026-12-29T05:13:38.780Z",
+ "total": 2080,
  "days": [
   {
    "date": "2025-12-28",
@@ -1044,7 +1044,7 @@
   },
   {
    "date": "2026-09-14",
-   "count": 49
+   "count": 50
   },
   {
    "date": "2026-09-15",
@@ -1220,7 +1220,7 @@
   },
   {
    "date": "2026-10-28",
-   "count": 28
+   "count": 29
   },
   {
    "date": "2026-10-29",
@@ -1272,7 +1272,7 @@
   },
   {
    "date": "2026-11-10",
-   "count": 7
+   "count": 8
   },
   {
    "date": "2026-11-11",
@@ -1340,7 +1340,7 @@
   },
   {
    "date": "2026-11-27",
-   "count": 20
+   "count": 21
   },
   {
    "date": "2026-11-28",
@@ -1452,7 +1452,7 @@
   },
   {
    "date": "2026-12-25",
-   "count": 8
+   "count": 10
   },
   {
    "date": "2026-12-26",
@@ -1464,11 +1464,43 @@
   },
   {
    "date": "2026-12-28",
-   "count": 4
+   "count": 40
+  },
+  {
+   "date": "2026-12-29",
+   "count": 1
   }
  ],
- "mergedTotal": 116,
+ "mergedTotal": 120,
  "merged": [
+  {
+   "repo": "kubescape/cel-admission-library",
+   "number": 263,
+   "title": "docs(C-0327): document rolling back past tokenExchange support",
+   "url": "https://github.com/kubescape/cel-admission-library/pull/263",
+   "mergedAt": "2026-12-28T19:42:55Z"
+  },
+  {
+   "repo": "harshitnub077/Hirivo",
+   "number": 4,
+   "title": "v4.3.0: asks before every Submit, learns from what you type, and takes LinkedIn jobs to the company's form",
+   "url": "https://github.com/harshitnub077/Hirivo/pull/4",
+   "mergedAt": "2026-12-28T15:37:05Z"
+  },
+  {
+   "repo": "harshitnub077/Hirivo",
+   "number": 3,
+   "title": "v4.2.0: fills whole applications in view, and writes messages per job",
+   "url": "https://github.com/harshitnub077/Hirivo/pull/3",
+   "mergedAt": "2026-12-28T14:44:27Z"
+  },
+  {
+   "repo": "harshitnub077/Scapebit",
+   "number": 1,
+   "title": "Add llama.cpp Q4_0 target and document PyTorch bfloat16 truncation on ARM",
+   "url": "https://github.com/harshitnub077/Scapebit/pull/1",
+   "mergedAt": "2026-12-28T07:47:02Z"
+  },
   {
    "repo": "kubescape/regolibrary",
    "number": 1172,
