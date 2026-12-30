@@ -1,6 +1,6 @@
 {
- "syncedAt": "2026-12-29T05:13:38.780Z",
- "total": 2080,
+ "syncedAt": "2026-12-30T04:02:17.780Z",
+ "total": 2082,
  "days": [
   {
    "date": "2025-12-28",
@@ -1468,11 +1468,22 @@
   },
   {
    "date": "2026-12-29",
-   "count": 1
+   "count": 3
+  },
+  {
+   "date": "2026-12-30",
+   "count": 0
   }
  ],
- "mergedTotal": 120,
+ "mergedTotal": 121,
  "merged": [
+  {
+   "repo": "kubescape/cel-admission-library",
+   "number": 268,
+   "title": "docs(C-0327): guard the rollback migration against concurrent changes",
+   "url": "https://github.com/kubescape/cel-admission-library/pull/268",
+   "mergedAt": "2026-12-29T14:31:18Z"
+  },
   {
    "repo": "kubescape/cel-admission-library",
    "number": 263,
