@@ -1,6 +1,6 @@
 {
- "syncedAt": "2026-12-30T04:02:17.780Z",
- "total": 2082,
+ "syncedAt": "2026-12-31T04:14:19.494Z",
+ "total": 2084,
  "days": [
   {
    "date": "2025-12-28",
@@ -1473,10 +1473,28 @@
   {
    "date": "2026-12-30",
    "count": 0
+  },
+  {
+   "date": "2026-12-31",
+   "count": 2
   }
  ],
- "mergedTotal": 121,
+ "mergedTotal": 123,
  "merged": [
+  {
+   "repo": "fossology/fossology-python",
+   "number": 219,
+   "title": "fix(search): send search options as query parameters in API v2",
+   "url": "https://github.com/fossology/fossology-python/pull/219",
+   "mergedAt": "2026-12-30T20:23:23Z"
+  },
+  {
+   "repo": "fossology/fossology-python",
+   "number": 217,
+   "title": "fix(folders): send folder options as query parameters in API v2",
+   "url": "https://github.com/fossology/fossology-python/pull/217",
+   "mergedAt": "2026-12-30T20:11:23Z"
+  },
   {
    "repo": "kubescape/cel-admission-library",
    "number": 268,
